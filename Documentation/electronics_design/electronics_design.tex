@@ -97,6 +97,12 @@ As might be expected with this kind of project, the electronics design\footnote{
 
 \section{How keyboard internals work}
 
+\subsection{Hall-effect switches}
+
+Hall-effect switches are really great for overall true performance, but are much more limited when it comes to practicality. Due to the way they function, hall-effect switches give constant power draw which then means that the battery life ends up lasting on the order of hours, instead of days. To alleviate this, strobed power zones are used to only activate keys every $1/n$ instances.
+
+This then decreases the resolution of key presses, however, which begins to defeat the point of using hall-effect switches in the first place. A middle-ground can be obtained then, by having some priority switches which are polled almost always (such as WASD), then a separately banked set of switches that are dispersed by other regions in order of priority like the F-row or number keys.
+
 \section{Open-source inspiration}
 
 \subsection{Christian Selig's interpretation}

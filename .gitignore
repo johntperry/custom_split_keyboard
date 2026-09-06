@@ -54,6 +54,9 @@ env/
 ~$*.sld*
 ~$*.sd*
 
+# Ignore all references to 'off the shelf' parts unless specified otherwise
+OTS/
+
 # Solidworks simulation file types
 *.CWR
 *.DSP
