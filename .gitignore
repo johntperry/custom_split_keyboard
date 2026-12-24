@@ -25,6 +25,10 @@ env/
 *.parquet
 *.csv
 
+# Documentation
+site/
+.cache/
+
 # LaTeX-common filetypes
 *.aux
 *.bcf
@@ -33,6 +37,7 @@ env/
 *.dvi
 *.pdf
 *.png
+!docs/assets/*.png
 *.bbl
 *.blg
 *.fdb_latexmk

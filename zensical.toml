@@ -1,0 +1,62 @@
+[project]
+site_name = "Custom Split Keyboard Documentation"
+repo_url = "https://github.com/johntperry/custom_split_keyboard"
+repo_name = "johntperry/custom_split_keyboard"
+language = "en"
+
+[theme]
+name = "material"
+
+# UI Features
+features = [
+  "navigation.instant",
+  "navigation.expand",
+  "navigation.top",
+  "search.suggest",
+  "search.highlight",
+  "content.code.copy"
+]
+
+# Color Palette / Light & Dark Mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+# Markdown Extensions
+[markdown]
+extensions = [
+  "admonition",
+  "footnotes",
+  "pymdownx.details",
+  "pymdownx.inlinehilite",
+  "pymdownx.snippets",
+  "pymdownx.superfences",
+  "tables"
+]
+
+# Extension Parameters
+[markdown.extensions_config."pymdownx.highlight"]
+anchor_linenums = true
+
+# Navigation Structure
+[[nav]]
+"Overview" = "index.md"
+
+[[nav]]
+"Design" = [
+  { "Keyboard Layout" = "design/keyboard-layout.md" },
+  { "Electronics Design" = "design/electronics-design.md" },
+  { "Mechanical Design" = "design/mechanical-design.md" }
+]
