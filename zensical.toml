@@ -3,7 +3,6 @@ site_name = "Custom Split Keyboard Documentation"
 site_url = "https://jp2065.user.srcf.net/docs/keyboard/"
 repo_url = "https://github.com/johntperry/custom_split_keyboard"
 repo_name = "johntperry/custom_split_keyboard"
-language = "en"
 
 [theme]
 name = "material"

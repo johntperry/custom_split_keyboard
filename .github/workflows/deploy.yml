@@ -25,7 +25,9 @@ jobs:
           pip install zensical
 
       - name: Build static site with Zensical
-        run: zensical build
+        run: |
+          zensical build --strict
+          test -f site/index.html
 
       - name: Sync compiled site output to SRCF server
         uses: easingthemes/ssh-deploy@main
@@ -41,12 +43,16 @@ jobs:
     runs-on: ubuntu-latest
     needs: build-docs
     steps:
-      - name: Execute git pull on SRCF server
+      - name: Execute git pull and publish docs on SRCF server
         uses: appleboy/ssh-action@v1.0.3
         with:
           host: "shell.srcf.net"
           username: "jp2065"
           key: ${{ secrets.SRCF_SSH_KEY }}
           script: |
+            set -e
             cd ~/jp2065-website
             git pull origin main
+            mkdir -p ~/public_html/docs/keyboard
+            rsync -avz --delete --exclude='.gitkeep' ~/jp2065-website/public_html/docs/keyboard/ ~/public_html/docs/keyboard/
+            test -f ~/public_html/docs/keyboard/index.html
