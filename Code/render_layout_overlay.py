@@ -225,6 +225,7 @@ def draw_half(
         base = str(kdef.get("base", ""))
         shift = str(kdef.get("shift", ""))
         fn = str(kdef.get("fn", ""))
+        homing = bool(kdef.get("homing", False))
 
         if base:
             bx, by = local_to_world(
@@ -279,6 +280,18 @@ def draw_half(
                 color="#1B4F72",
                 rotation=sw.rot_deg,
                 rotation_mode="anchor",
+                zorder=4,
+            )
+
+        if homing:
+            hx0, hy0 = local_to_world(sw.x, sw.y, sw.rot_deg, -2.0, -half_w + 1.2)
+            hx1, hy1 = local_to_world(sw.x, sw.y, sw.rot_deg, 2.0, -half_w + 1.2)
+            ax.plot(
+                [hx0, hx1],
+                [hy0, hy1],
+                color="#444444",
+                linewidth=1.8,
+                solid_capstyle="round",
                 zorder=4,
             )
 
