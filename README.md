@@ -1,1 +1,3 @@
-Repository containing the project files for a custom ortholinear wireless split keyboard.
+# Custom Split Keyboard
+
+A project on the development of a custom split keyboard, with strobed hall-effect switches

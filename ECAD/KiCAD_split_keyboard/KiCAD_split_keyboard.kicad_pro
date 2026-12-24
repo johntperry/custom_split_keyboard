@@ -661,17 +661,26 @@
     "top_level_sheets": [
       {
         "filename": "KiCAD_split_keyboard.kicad_sch",
-        "name": "Root",
+        "name": "Key_Switch",
         "uuid": "ab4a9fd0-cad7-4f16-9fdf-fcfac500e50d"
+      },
+      {
+        "filename": "zone_1.kicad_sch",
+        "name": "Zone_1",
+        "uuid": "9424a456-cf17-4852-a045-e33ed353d85c"
       }
     ],
-    "used_designators": "IC1",
+    "used_designators": "SW1,IC1",
     "variants": []
   },
   "sheets": [
     [
+      "9424a456-cf17-4852-a045-e33ed353d85c",
+      "Zone_1"
+    ],
+    [
       "ab4a9fd0-cad7-4f16-9fdf-fcfac500e50d",
-      "Root"
+      "Key_Switch"
     ]
   ],
   "text_variables": {},

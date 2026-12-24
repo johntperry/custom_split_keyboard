@@ -87,14 +87,227 @@
 			(outputdirectory "")
 		)
 	)
+	(footprint "custom_split_keyboard:GATERON_Magnetic_Jade"
+		(layer "F.Cu")
+		(uuid "38e162c6-6591-4598-843c-9b24426e1423")
+		(at 85.025 91.025)
+		(descr "LH,3-Pin (SOT-23W)-1")
+		(tags "Integrated Circuit")
+		(property "Reference" "SW1"
+			(at 0 -3 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "40ddf56a-f344-4a28-b723-2672ef3ef8ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "SW_SPST"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3c571bdb-45ba-4884-b8f3-51d6682a8748")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4a371ec-1dd5-4af1-be7e-c8b9774a4a06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77eab5c7-7d87-4544-8a88-531b9f731d4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/cf7a8a0e-9bd9-4c63-b606-5ac6c1cce32e")
+		(sheetname "/")
+		(sheetfile "KiCAD_split_keyboard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -7 -7)
+			(end 7 7)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "fabbe38a-91ab-4c49-a437-f9cf9616087d")
+		)
+		(fp_circle
+			(center -5.075 0)
+			(end -4.225 0)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "Edge.Cuts")
+			(uuid "f183ef32-020a-43ce-ab0b-37bf7ff44172")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.6 0)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "Edge.Cuts")
+			(uuid "4abe91de-d00d-4ec8-b052-9cad9f152a93")
+		)
+		(fp_circle
+			(center 5.075 0)
+			(end 5.925 0)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "Edge.Cuts")
+			(uuid "465ad32e-c195-42dd-af8f-3463390c0d9b")
+		)
+		(fp_rect
+			(start -8.5 -8.5)
+			(end 8.5 8.5)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "7b27e27c-3980-4287-9230-b8af32dada47")
+		)
+		(fp_text user "KS**"
+			(at -6 -3.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "0f08b87b-b99d-40d6-8521-86e181dbeb4a")
+			(effects
+				(font
+					(size 2 2)
+					(thickness 0.3)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "HS"
+			(at -3.525 6.475 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "d638237b-17ac-4474-9665-dc898b8cccef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 2.975 -5.025 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "1457033f-5bf5-4171-a016-0343b1ffc68d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(zone
+			(layer "F.SilkS")
+			(uuid "370b5370-f528-454a-b264-59606952df0b")
+			(name "Hall Sensor")
+			(hatch edge 0.4)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled yes)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 83.025 94.025) (xy 87.025 94.025) (xy 87.025 96.025) (xy 83.025 96.025)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "A1309LLHLT-RP9-T.stp"
+			(offset
+				(xyz -0.66 0.87 2.36)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
+		(model "/var/home/jtper/Dev/projects/custom_split_keyboard/CAD/3D_Files/Gateron_Low_Profile_Switch/Gateron-Low_Profile-Magnetic-Jade.stp"
+			(offset
+				(xyz 26.5 -9 -6.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+	)
 	(footprint "custom_split_keyboard:SOT95P285X113-3N"
 		(layer "F.Cu")
 		(uuid "c494dad8-fee1-409a-bfff-4ca300868ca5")
-		(at 88.15 72.825)
+		(at 85 95.6 -90)
 		(descr "LH,3-Pin (SOT-23W)-1")
 		(tags "Integrated Circuit")
 		(property "Reference" "IC1"
-			(at 0 -3 0)
+			(at -0.6 -3.5 180)
 			(layer "F.SilkS")
 			(uuid "06f81380-47ca-4bed-b14b-0a114b87a6de")
 			(effects
@@ -105,7 +318,7 @@
 			)
 		)
 		(property "Value" "A1309LLHLT-RP9-T"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a50caa15-d053-4f10-9834-2656c95572bc")
@@ -117,7 +330,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.allegromicro.com/~/media/Files/Datasheets/A1308-9-Datasheet.ashx"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "51ecd1f8-4bdb-4f94-809a-fa9d89cb2181")
@@ -128,7 +341,7 @@
 			)
 		)
 		(property "Description" "Linear Hall-Effect Sensor IC With Analog Output"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f6fd6515-75a5-433b-a4ad-f52f93ddb78e")
@@ -139,7 +352,7 @@
 			)
 		)
 		(property "Height" "1.13"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -152,7 +365,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Allegro Microsystems"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -165,7 +378,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "A1309LLHLT-RP9-T"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -178,7 +391,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -191,7 +404,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -204,7 +417,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -217,7 +430,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -238,8 +451,28 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr smd)
+		(attr smd allow_missing_courtyard)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.575 1.5)
+			(end -0.575 -1.5)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "09f35876-a7f7-412f-8eb2-c4e4ef4ac59d")
+		)
+		(fp_line
+			(start 0.575 1.5)
+			(end -0.575 1.5)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7626a277-bc6c-414a-a62c-cd059bdccf22")
+		)
 		(fp_line
 			(start -1.875 -1.5)
 			(end -0.925 -1.5)
@@ -261,16 +494,6 @@
 			(uuid "1a3f5d0a-b842-4154-93da-b4af4c36db1f")
 		)
 		(fp_line
-			(start -0.575 1.5)
-			(end -0.575 -1.5)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "09f35876-a7f7-412f-8eb2-c4e4ef4ac59d")
-		)
-		(fp_line
 			(start 0.575 -1.5)
 			(end 0.575 1.5)
 			(stroke
@@ -279,26 +502,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "fbba721d-ffbe-4adb-a09a-0a28ad2ac89d")
-		)
-		(fp_line
-			(start 0.575 1.5)
-			(end -0.575 1.5)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "7626a277-bc6c-414a-a62c-cd059bdccf22")
-		)
-		(fp_line
-			(start -2.125 -1.8)
-			(end 2.125 -1.8)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "dff2dbfc-51ba-4d77-a2e2-78cda84a88d8")
 		)
 		(fp_line
 			(start -2.125 1.8)
@@ -311,16 +514,6 @@
 			(uuid "e0b9ed53-138d-4499-be22-e1dcd87013b2")
 		)
 		(fp_line
-			(start 2.125 -1.8)
-			(end 2.125 1.8)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "05cabd0d-98dc-4900-8e6f-1a139985be69")
-		)
-		(fp_line
 			(start 2.125 1.8)
 			(end -2.125 1.8)
 			(stroke
@@ -331,24 +524,24 @@
 			(uuid "882b1681-4f43-4f95-9052-25810c83736d")
 		)
 		(fp_line
-			(start -0.988 -1.5)
-			(end 0.988 -1.5)
+			(start -2.125 -1.8)
+			(end 2.125 -1.8)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "c745b31b-73dd-4df2-a63f-002c2c60ac41")
+			(layer "F.CrtYd")
+			(uuid "dff2dbfc-51ba-4d77-a2e2-78cda84a88d8")
 		)
 		(fp_line
-			(start -0.988 -0.55)
-			(end -0.038 -1.5)
+			(start 2.125 -1.8)
+			(end 2.125 1.8)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "65833920-e3a6-44bb-9c67-b45acbd93584")
+			(layer "F.CrtYd")
+			(uuid "05cabd0d-98dc-4900-8e6f-1a139985be69")
 		)
 		(fp_line
 			(start -0.988 1.5)
@@ -361,16 +554,6 @@
 			(uuid "47b40d81-2cf0-4ec8-9b76-8bdb22bf1fb2")
 		)
 		(fp_line
-			(start 0.988 -1.5)
-			(end 0.988 1.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "cb35cbc1-cde9-4032-856d-73ba9c71ec26")
-		)
-		(fp_line
 			(start 0.988 1.5)
 			(end -0.988 1.5)
 			(stroke
@@ -380,8 +563,38 @@
 			(layer "F.Fab")
 			(uuid "27cff5b1-c395-484e-b1af-411561720eaf")
 		)
+		(fp_line
+			(start -0.988 -0.55)
+			(end -0.038 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "65833920-e3a6-44bb-9c67-b45acbd93584")
+		)
+		(fp_line
+			(start -0.988 -1.5)
+			(end 0.988 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c745b31b-73dd-4df2-a63f-002c2c60ac41")
+		)
+		(fp_line
+			(start 0.988 -1.5)
+			(end 0.988 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cb35cbc1-cde9-4032-856d-73ba9c71ec26")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 3 0)
+			(at -0.6 3.5 180)
 			(layer "F.Fab")
 			(uuid "6e9378f8-4a7f-456a-95fb-6444f5bb2042")
 			(effects
@@ -392,7 +605,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -1.4 -0.95 90)
+			(at -1.4 -0.95)
 			(size 0.6 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(IC1-VCC-Pad1)")
@@ -401,7 +614,7 @@
 			(uuid "8c5df379-ed63-493f-9b05-5f97382098dc")
 		)
 		(pad "2" smd rect
-			(at -1.4 0.95 90)
+			(at -1.4 0.95)
 			(size 0.6 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(IC1-VOUT-Pad2)")
@@ -410,7 +623,7 @@
 			(uuid "f9d96cbf-2c59-498c-90bc-b0a734f151b3")
 		)
 		(pad "3" smd rect
-			(at 1.4 0 90)
+			(at 1.4 0)
 			(size 0.6 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(IC1-GND-Pad3)")

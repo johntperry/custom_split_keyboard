@@ -5,6 +5,156 @@
 	(uuid "ab4a9fd0-cad7-4f16-9fdf-fcfac500e50d")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Switch:SW_SPST"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPST"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single Pole Single Throw (SPST) switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch lever"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPST_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0.254) (xy 1.524 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPST_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "custom_split_keyboard:A1309LLHLT-RP9-T"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -222,9 +372,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 91.44 59.69)
+		(uuid "09fdacac-bedd-4bcb-8775-4ee2098be53c")
+	)
+	(no_connect
+		(at 101.6 59.69)
+		(uuid "456be363-8551-4e42-aaab-71384b842d2c")
+	)
 	(symbol
 		(lib_id "custom_split_keyboard:A1309LLHLT-RP9-T")
-		(at 74.93 57.15 0)
+		(at 83.82 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -235,7 +393,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d00281e-b455-4f2b-bb02-5fa97a6ce7ed")
 		(property "Reference" "IC1"
-			(at 88.9 49.53 0)
+			(at 97.79 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -245,7 +403,7 @@
 			)
 		)
 		(property "Value" "A1309LLHLT-RP9-T"
-			(at 88.9 52.07 0)
+			(at 97.79 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -255,7 +413,7 @@
 			)
 		)
 		(property "Footprint" "custom_split_keyboard:SOT95P285X113-3N"
-			(at 99.06 152.07 0)
+			(at 107.95 166.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -267,7 +425,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.allegromicro.com/~/media/Files/Datasheets/A1308-9-Datasheet.ashx"
-			(at 99.06 252.07 0)
+			(at 107.95 266.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -279,7 +437,7 @@
 			)
 		)
 		(property "Description" "Linear Hall-Effect Sensor IC With Analog Output"
-			(at 74.93 57.15 0)
+			(at 83.82 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -290,7 +448,7 @@
 			)
 		)
 		(property "Height" "1.13"
-			(at 99.06 452.07 0)
+			(at 107.95 466.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -302,7 +460,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Allegro Microsystems"
-			(at 99.06 552.07 0)
+			(at 107.95 566.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -314,7 +472,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "A1309LLHLT-RP9-T"
-			(at 99.06 652.07 0)
+			(at 107.95 666.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -326,7 +484,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 99.06 752.07 0)
+			(at 107.95 766.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -338,7 +496,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 99.06 852.07 0)
+			(at 107.95 866.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -350,7 +508,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 99.06 952.07 0)
+			(at 107.95 966.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -362,7 +520,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 99.06 1052.07 0)
+			(at 107.95 1066.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -391,9 +549,89 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "Switch:SW_SPST")
+		(at 96.52 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf7a8a0e-9bd9-4c63-b606-5ac6c1cce32e")
+		(property "Reference" "SW1"
+			(at 96.52 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPST"
+			(at 96.52 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "custom_split_keyboard:GATERON_Magnetic_Jade"
+			(at 96.52 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 96.52 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "652a27dc-a119-44f8-a381-507aab8722c1")
+		)
+		(pin "1"
+			(uuid "337f82fe-7152-4b8a-9560-2776333b6192")
+		)
+		(instances
+			(project "KiCAD_split_keyboard"
+				(path "/ab4a9fd0-cad7-4f16-9fdf-fcfac500e50d"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
-			(page "1")
+			(page "2")
 		)
 	)
 	(embedded_fonts no)
