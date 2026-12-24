@@ -1,0 +1,6671 @@
+
+
+(kicad_pcb
+  (version 20240108)
+  (generator "ergogen")
+  (generator_version "4.2.1")
+  (general
+    (thickness 1.6)
+    (legacy_teardrops no)
+  )
+  (paper "A3")
+  (title_block
+    (title "simple_split")
+    (date "2026-12-24")
+    (rev "v1.0.0")
+    (company "Unknown")
+  )
+
+  (layers
+    (0 "F.Cu" signal)
+    (31 "B.Cu" signal)
+    (32 "B.Adhes" user "B.Adhesive")
+    (33 "F.Adhes" user "F.Adhesive")
+    (34 "B.Paste" user)
+    (35 "F.Paste" user)
+    (36 "B.SilkS" user "B.Silkscreen")
+    (37 "F.SilkS" user "F.Silkscreen")
+    (38 "B.Mask" user)
+    (39 "F.Mask" user)
+    (40 "Dwgs.User" user "User.Drawings")
+    (41 "Cmts.User" user "User.Comments")
+    (42 "Eco1.User" user "User.Eco1")
+    (43 "Eco2.User" user "User.Eco2")
+    (44 "Edge.Cuts" user)
+    (45 "Margin" user)
+    (46 "B.CrtYd" user "B.Courtyard")
+    (47 "F.CrtYd" user "F.Courtyard")
+    (48 "B.Fab" user)
+    (49 "F.Fab" user)
+  )
+
+  (setup
+    (pad_to_mask_clearance 0.05)
+    (allow_soldermask_bridges_in_footprints no)
+    (pcbplotparams
+      (layerselection 0x00010fc_ffffffff)
+      (plot_on_all_layers_selection 0x0000000_00000000)
+      (disableapertmacros no)
+      (usegerberextensions no)
+      (usegerberattributes yes)
+      (usegerberadvancedattributes yes)
+      (creategerberjobfile yes)
+      (dashed_line_dash_ratio 12.000000)
+      (dashed_line_gap_ratio 3.000000)
+      (svgprecision 4)
+      (plotframeref no)
+      (viasonmask no)
+      (mode 1)
+      (useauxorigin no)
+      (hpglpennumber 1)
+      (hpglpenspeed 20)
+      (hpglpendiameter 15.000000)
+      (pdf_front_fp_property_popups yes)
+      (pdf_back_fp_property_popups yes)
+      (dxfpolygonmode yes)
+      (dxfimperialunits yes)
+      (dxfusepcbnewfont yes)
+      (psnegative no)
+      (psa4output no)
+      (plotreference yes)
+      (plotvalue yes)
+      (plotfptext yes)
+      (plotinvisibletext no)
+      (sketchpadsonfab no)
+      (subtractmaskfromsilk no)
+      (outputformat 1)
+      (mirror no)
+      (drillshape 1)
+      (scaleselection 1)
+      (outputdirectory "")
+    )
+  )
+
+  (net 0 "")
+(net 1 "GND")
+(net 2 "matrix_ring_very_bottom")
+(net 3 "D1")
+(net 4 "D2")
+(net 5 "matrix_ring_bottom")
+(net 6 "matrix_ring_home")
+(net 7 "matrix_ring_top")
+(net 8 "matrix_ring_very_top")
+(net 9 "matrix_middle_very_bottom")
+(net 10 "matrix_middle_bottom")
+(net 11 "matrix_middle_home")
+(net 12 "matrix_middle_top")
+(net 13 "matrix_middle_very_top")
+(net 14 "matrix_index_very_bottom")
+(net 15 "matrix_index_bottom")
+(net 16 "matrix_index_home")
+(net 17 "matrix_index_top")
+(net 18 "matrix_index_very_top")
+(net 19 "matrix_inner_very_bottom")
+(net 20 "matrix_inner_bottom")
+(net 21 "matrix_inner_home")
+(net 22 "matrix_inner_top")
+(net 23 "matrix_inner_very_top")
+(net 24 "pinky_left_pinky_pinky_bottom")
+(net 25 "pinky_left_pinky_pinky_home_row")
+(net 26 "pinky_left_pinky_pinky_top")
+(net 27 "pinky_left_pinky_pinky_very_top")
+(net 28 "pinky_pinky_pinky_bottom")
+(net 29 "pinky_pinky_pinky_home_row")
+(net 30 "pinky_pinky_pinky_top")
+(net 31 "pinky_pinky_pinky_very_top")
+(net 32 "thumb_tucky")
+(net 33 "thumb_reachy")
+(net 34 "RAW")
+(net 35 "RST")
+(net 36 "VCC")
+(net 37 "matrix_pinky_home")
+(net 38 "P0")
+(net 39 "matrix_pinky_bottom")
+(net 40 "matrix_pinky_top")
+(net 41 "P101")
+(net 42 "P102")
+(net 43 "P107")
+(net 44 "MCU1_24")
+(net 45 "MCU1_1")
+(net 46 "MCU1_23")
+(net 47 "MCU1_2")
+(net 48 "MCU1_22")
+(net 49 "MCU1_3")
+(net 50 "MCU1_21")
+(net 51 "MCU1_4")
+(net 52 "MCU1_20")
+(net 53 "MCU1_5")
+(net 54 "MCU1_19")
+(net 55 "MCU1_6")
+(net 56 "MCU1_18")
+(net 57 "MCU1_7")
+(net 58 "MCU1_17")
+(net 59 "MCU1_8")
+(net 60 "MCU1_16")
+(net 61 "MCU1_9")
+(net 62 "MCU1_15")
+(net 63 "MCU1_10")
+(net 64 "MCU1_14")
+(net 65 "MCU1_11")
+(net 66 "MCU1_13")
+(net 67 "MCU1_12")
+
+  
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 70 137.427 0)
+    (property "Reference" "S1"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 2 "matrix_ring_very_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 2 "matrix_ring_very_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 2 "matrix_ring_very_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 2 "matrix_ring_very_bottom"))
+    
+  )
+    
+	(segment
+		(start 64.158 132.34699999999998)
+		(end 66.037 130.468)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 2)
+	)
+	(segment
+		(start 66.037 130.468)
+		(end 70 130.468)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 70 130.468)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 70 130.468)
+		(end 73.963 130.4675)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 73.963 130.468)
+		(end 75.842 132.34699999999998)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 70 131.49699999999999)
+    (end 71.029 130.468)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 2)
+  )
+  (segment
+    (start 74.166 130.468)
+    (end 77.085 133.387)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 2)
+  )
+  (segment
+    (start 77.085 133.387)
+    (end 77.085 134.887)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 2)
+  )
+  (segment
+    (start 71.029 130.468)
+    (end 74.166 130.468)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 2)
+  )
+  (via
+    (at 70 131.49699999999999)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 2)
+  )
+  (segment
+    (start 65.834 130.468)
+    (end 68.971 130.468)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 2)
+  )
+  (segment
+    (start 62.915 134.887)
+    (end 62.915 133.387)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 2)
+  )
+  (segment
+    (start 62.915 133.387)
+    (end 65.834 130.468)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 2)
+  )
+  (segment
+    (start 68.971 130.468)
+    (end 70 131.49699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 2)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 70 118.377 0)
+    (property "Reference" "S2"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 5 "matrix_ring_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 5 "matrix_ring_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 5 "matrix_ring_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 5 "matrix_ring_bottom"))
+    
+  )
+    
+	(segment
+		(start 64.158 113.297)
+		(end 66.037 111.41799999999999)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 5)
+	)
+	(segment
+		(start 66.037 111.41799999999999)
+		(end 70 111.41799999999999)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 70 111.41799999999999)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 70 111.41799999999999)
+		(end 73.963 111.41749999999999)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 73.963 111.41799999999999)
+		(end 75.842 113.297)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 70 112.447)
+    (end 71.029 111.41799999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 5)
+  )
+  (segment
+    (start 74.166 111.41799999999999)
+    (end 77.085 114.33699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 5)
+  )
+  (segment
+    (start 77.085 114.33699999999999)
+    (end 77.085 115.83699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 5)
+  )
+  (segment
+    (start 71.029 111.41799999999999)
+    (end 74.166 111.41799999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 5)
+  )
+  (via
+    (at 70 112.447)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 5)
+  )
+  (segment
+    (start 65.834 111.41799999999999)
+    (end 68.971 111.41799999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 5)
+  )
+  (segment
+    (start 62.915 115.83699999999999)
+    (end 62.915 114.33699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 5)
+  )
+  (segment
+    (start 62.915 114.33699999999999)
+    (end 65.834 111.41799999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 5)
+  )
+  (segment
+    (start 68.971 111.41799999999999)
+    (end 70 112.447)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 5)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 70 99.327 0)
+    (property "Reference" "S3"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 6 "matrix_ring_home")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 6 "matrix_ring_home")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 6 "matrix_ring_home"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 6 "matrix_ring_home"))
+    
+  )
+    
+	(segment
+		(start 64.158 94.247)
+		(end 66.037 92.368)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 6)
+	)
+	(segment
+		(start 66.037 92.368)
+		(end 70 92.368)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 70 92.368)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 70 92.368)
+		(end 73.963 92.36749999999999)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 73.963 92.368)
+		(end 75.842 94.247)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 70 93.39699999999999)
+    (end 71.029 92.368)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 6)
+  )
+  (segment
+    (start 74.166 92.368)
+    (end 77.085 95.28699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 6)
+  )
+  (segment
+    (start 77.085 95.28699999999999)
+    (end 77.085 96.78699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 6)
+  )
+  (segment
+    (start 71.029 92.368)
+    (end 74.166 92.368)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 6)
+  )
+  (via
+    (at 70 93.39699999999999)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 6)
+  )
+  (segment
+    (start 65.834 92.368)
+    (end 68.971 92.368)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 6)
+  )
+  (segment
+    (start 62.915 96.78699999999999)
+    (end 62.915 95.28699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 6)
+  )
+  (segment
+    (start 62.915 95.28699999999999)
+    (end 65.834 92.368)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 6)
+  )
+  (segment
+    (start 68.971 92.368)
+    (end 70 93.39699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 6)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 70 80.277 0)
+    (property "Reference" "S4"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 7 "matrix_ring_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 7 "matrix_ring_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 7 "matrix_ring_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 7 "matrix_ring_top"))
+    
+  )
+    
+	(segment
+		(start 64.158 75.197)
+		(end 66.037 73.318)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 7)
+	)
+	(segment
+		(start 66.037 73.318)
+		(end 70 73.318)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 70 73.318)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 70 73.318)
+		(end 73.963 73.3175)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 73.963 73.318)
+		(end 75.842 75.197)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 70 74.34700000000001)
+    (end 71.029 73.318)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 7)
+  )
+  (segment
+    (start 74.166 73.318)
+    (end 77.085 76.237)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 7)
+  )
+  (segment
+    (start 77.085 76.237)
+    (end 77.085 77.737)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 7)
+  )
+  (segment
+    (start 71.029 73.318)
+    (end 74.166 73.318)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 7)
+  )
+  (via
+    (at 70 74.34700000000001)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 7)
+  )
+  (segment
+    (start 65.834 73.318)
+    (end 68.971 73.318)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 7)
+  )
+  (segment
+    (start 62.915 77.737)
+    (end 62.915 76.237)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 7)
+  )
+  (segment
+    (start 62.915 76.237)
+    (end 65.834 73.318)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 7)
+  )
+  (segment
+    (start 68.971 73.318)
+    (end 70 74.34700000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 7)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 70 61.227000000000004 0)
+    (property "Reference" "S5"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 8 "matrix_ring_very_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 8 "matrix_ring_very_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 8 "matrix_ring_very_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 8 "matrix_ring_very_top"))
+    
+  )
+    
+	(segment
+		(start 64.158 56.147000000000006)
+		(end 66.037 54.268)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 8)
+	)
+	(segment
+		(start 66.037 54.268)
+		(end 70 54.268)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 70 54.268)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 70 54.268)
+		(end 73.963 54.267500000000005)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 73.963 54.268)
+		(end 75.842 56.147000000000006)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 70 55.297000000000004)
+    (end 71.029 54.268)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 8)
+  )
+  (segment
+    (start 74.166 54.268)
+    (end 77.085 57.187000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 8)
+  )
+  (segment
+    (start 77.085 57.187000000000005)
+    (end 77.085 58.687000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 8)
+  )
+  (segment
+    (start 71.029 54.268)
+    (end 74.166 54.268)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 8)
+  )
+  (via
+    (at 70 55.297000000000004)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 8)
+  )
+  (segment
+    (start 65.834 54.268)
+    (end 68.971 54.268)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 8)
+  )
+  (segment
+    (start 62.915 58.687000000000005)
+    (end 62.915 57.187000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 8)
+  )
+  (segment
+    (start 62.915 57.187000000000005)
+    (end 65.834 54.268)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 8)
+  )
+  (segment
+    (start 68.971 54.268)
+    (end 70 55.297000000000004)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 8)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 89 132.6645 0)
+    (property "Reference" "S6"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 9 "matrix_middle_very_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 9 "matrix_middle_very_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 9 "matrix_middle_very_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 9 "matrix_middle_very_bottom"))
+    
+  )
+    
+	(segment
+		(start 83.158 127.5845)
+		(end 85.037 125.7055)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 9)
+	)
+	(segment
+		(start 85.037 125.7055)
+		(end 89 125.7055)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 89 125.7055)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 89 125.7055)
+		(end 92.963 125.705)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 92.963 125.7055)
+		(end 94.842 127.5845)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 89 126.7345)
+    (end 90.029 125.7055)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 9)
+  )
+  (segment
+    (start 93.166 125.7055)
+    (end 96.085 128.6245)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 9)
+  )
+  (segment
+    (start 96.085 128.6245)
+    (end 96.085 130.1245)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 9)
+  )
+  (segment
+    (start 90.029 125.7055)
+    (end 93.166 125.7055)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 9)
+  )
+  (via
+    (at 89 126.7345)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 9)
+  )
+  (segment
+    (start 84.834 125.7055)
+    (end 87.971 125.7055)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 9)
+  )
+  (segment
+    (start 81.915 130.1245)
+    (end 81.915 128.6245)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 9)
+  )
+  (segment
+    (start 81.915 128.6245)
+    (end 84.834 125.7055)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 9)
+  )
+  (segment
+    (start 87.971 125.7055)
+    (end 89 126.7345)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 9)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 89 113.6145 0)
+    (property "Reference" "S7"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 10 "matrix_middle_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 10 "matrix_middle_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 10 "matrix_middle_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 10 "matrix_middle_bottom"))
+    
+  )
+    
+	(segment
+		(start 83.158 108.53450000000001)
+		(end 85.037 106.6555)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 10)
+	)
+	(segment
+		(start 85.037 106.6555)
+		(end 89 106.6555)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 89 106.6555)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 89 106.6555)
+		(end 92.963 106.655)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 92.963 106.6555)
+		(end 94.842 108.53450000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 89 107.68450000000001)
+    (end 90.029 106.6555)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 10)
+  )
+  (segment
+    (start 93.166 106.6555)
+    (end 96.085 109.5745)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 10)
+  )
+  (segment
+    (start 96.085 109.5745)
+    (end 96.085 111.0745)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 10)
+  )
+  (segment
+    (start 90.029 106.6555)
+    (end 93.166 106.6555)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 10)
+  )
+  (via
+    (at 89 107.68450000000001)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 10)
+  )
+  (segment
+    (start 84.834 106.6555)
+    (end 87.971 106.6555)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 10)
+  )
+  (segment
+    (start 81.915 111.0745)
+    (end 81.915 109.5745)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 10)
+  )
+  (segment
+    (start 81.915 109.5745)
+    (end 84.834 106.6555)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 10)
+  )
+  (segment
+    (start 87.971 106.6555)
+    (end 89 107.68450000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 10)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 89 94.56450000000001 0)
+    (property "Reference" "S8"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 11 "matrix_middle_home")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 11 "matrix_middle_home")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 11 "matrix_middle_home"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 11 "matrix_middle_home"))
+    
+  )
+    
+	(segment
+		(start 83.158 89.48450000000001)
+		(end 85.037 87.6055)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 11)
+	)
+	(segment
+		(start 85.037 87.6055)
+		(end 89 87.6055)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 89 87.6055)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 89 87.6055)
+		(end 92.963 87.605)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 92.963 87.6055)
+		(end 94.842 89.48450000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 89 88.6345)
+    (end 90.029 87.6055)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 11)
+  )
+  (segment
+    (start 93.166 87.6055)
+    (end 96.085 90.5245)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 11)
+  )
+  (segment
+    (start 96.085 90.5245)
+    (end 96.085 92.0245)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 11)
+  )
+  (segment
+    (start 90.029 87.6055)
+    (end 93.166 87.6055)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 11)
+  )
+  (via
+    (at 89 88.6345)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 11)
+  )
+  (segment
+    (start 84.834 87.6055)
+    (end 87.971 87.6055)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 11)
+  )
+  (segment
+    (start 81.915 92.0245)
+    (end 81.915 90.5245)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 11)
+  )
+  (segment
+    (start 81.915 90.5245)
+    (end 84.834 87.6055)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 11)
+  )
+  (segment
+    (start 87.971 87.6055)
+    (end 89 88.6345)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 11)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 89 75.51450000000001 0)
+    (property "Reference" "S9"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 12 "matrix_middle_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 12 "matrix_middle_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 12 "matrix_middle_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 12 "matrix_middle_top"))
+    
+  )
+    
+	(segment
+		(start 83.158 70.43450000000001)
+		(end 85.037 68.55550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 12)
+	)
+	(segment
+		(start 85.037 68.55550000000001)
+		(end 89 68.55550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 89 68.55550000000001)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 89 68.55550000000001)
+		(end 92.963 68.555)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 92.963 68.55550000000001)
+		(end 94.842 70.43450000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 89 69.58450000000002)
+    (end 90.029 68.55550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 12)
+  )
+  (segment
+    (start 93.166 68.55550000000001)
+    (end 96.085 71.4745)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 12)
+  )
+  (segment
+    (start 96.085 71.4745)
+    (end 96.085 72.9745)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 12)
+  )
+  (segment
+    (start 90.029 68.55550000000001)
+    (end 93.166 68.55550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 12)
+  )
+  (via
+    (at 89 69.58450000000002)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 12)
+  )
+  (segment
+    (start 84.834 68.55550000000001)
+    (end 87.971 68.55550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 12)
+  )
+  (segment
+    (start 81.915 72.9745)
+    (end 81.915 71.4745)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 12)
+  )
+  (segment
+    (start 81.915 71.4745)
+    (end 84.834 68.55550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 12)
+  )
+  (segment
+    (start 87.971 68.55550000000001)
+    (end 89 69.58450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 12)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 89 56.464500000000015 0)
+    (property "Reference" "S10"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 13 "matrix_middle_very_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 13 "matrix_middle_very_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 13 "matrix_middle_very_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 13 "matrix_middle_very_top"))
+    
+  )
+    
+	(segment
+		(start 83.158 51.38450000000002)
+		(end 85.037 49.50550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 13)
+	)
+	(segment
+		(start 85.037 49.50550000000001)
+		(end 89 49.50550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 89 49.50550000000001)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 89 49.50550000000001)
+		(end 92.963 49.50500000000002)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 92.963 49.50550000000001)
+		(end 94.842 51.38450000000002)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 89 50.534500000000016)
+    (end 90.029 49.50550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 13)
+  )
+  (segment
+    (start 93.166 49.50550000000001)
+    (end 96.085 52.424500000000016)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 13)
+  )
+  (segment
+    (start 96.085 52.424500000000016)
+    (end 96.085 53.924500000000016)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 13)
+  )
+  (segment
+    (start 90.029 49.50550000000001)
+    (end 93.166 49.50550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 13)
+  )
+  (via
+    (at 89 50.534500000000016)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 13)
+  )
+  (segment
+    (start 84.834 49.50550000000001)
+    (end 87.971 49.50550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 13)
+  )
+  (segment
+    (start 81.915 53.924500000000016)
+    (end 81.915 52.424500000000016)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 13)
+  )
+  (segment
+    (start 81.915 52.424500000000016)
+    (end 84.834 49.50550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 13)
+  )
+  (segment
+    (start 87.971 49.50550000000001)
+    (end 89 50.534500000000016)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 13)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 108 137.427 0)
+    (property "Reference" "S11"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 14 "matrix_index_very_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 14 "matrix_index_very_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 14 "matrix_index_very_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 14 "matrix_index_very_bottom"))
+    
+  )
+    
+	(segment
+		(start 102.158 132.34699999999998)
+		(end 104.037 130.468)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 14)
+	)
+	(segment
+		(start 104.037 130.468)
+		(end 108 130.468)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 108 130.468)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 108 130.468)
+		(end 111.963 130.4675)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 111.963 130.468)
+		(end 113.842 132.34699999999998)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 108 131.49699999999999)
+    (end 109.029 130.468)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 14)
+  )
+  (segment
+    (start 112.166 130.468)
+    (end 115.085 133.387)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 14)
+  )
+  (segment
+    (start 115.085 133.387)
+    (end 115.085 134.887)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 14)
+  )
+  (segment
+    (start 109.029 130.468)
+    (end 112.166 130.468)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 14)
+  )
+  (via
+    (at 108 131.49699999999999)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 14)
+  )
+  (segment
+    (start 103.834 130.468)
+    (end 106.971 130.468)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 14)
+  )
+  (segment
+    (start 100.915 134.887)
+    (end 100.915 133.387)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 14)
+  )
+  (segment
+    (start 100.915 133.387)
+    (end 103.834 130.468)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 14)
+  )
+  (segment
+    (start 106.971 130.468)
+    (end 108 131.49699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 14)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 108 118.377 0)
+    (property "Reference" "S12"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 15 "matrix_index_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 15 "matrix_index_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 15 "matrix_index_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 15 "matrix_index_bottom"))
+    
+  )
+    
+	(segment
+		(start 102.158 113.297)
+		(end 104.037 111.41799999999999)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 15)
+	)
+	(segment
+		(start 104.037 111.41799999999999)
+		(end 108 111.41799999999999)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 108 111.41799999999999)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 108 111.41799999999999)
+		(end 111.963 111.41749999999999)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 111.963 111.41799999999999)
+		(end 113.842 113.297)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 108 112.447)
+    (end 109.029 111.41799999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 15)
+  )
+  (segment
+    (start 112.166 111.41799999999999)
+    (end 115.085 114.33699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 15)
+  )
+  (segment
+    (start 115.085 114.33699999999999)
+    (end 115.085 115.83699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 15)
+  )
+  (segment
+    (start 109.029 111.41799999999999)
+    (end 112.166 111.41799999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 15)
+  )
+  (via
+    (at 108 112.447)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 15)
+  )
+  (segment
+    (start 103.834 111.41799999999999)
+    (end 106.971 111.41799999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 15)
+  )
+  (segment
+    (start 100.915 115.83699999999999)
+    (end 100.915 114.33699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 15)
+  )
+  (segment
+    (start 100.915 114.33699999999999)
+    (end 103.834 111.41799999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 15)
+  )
+  (segment
+    (start 106.971 111.41799999999999)
+    (end 108 112.447)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 15)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 108 99.327 0)
+    (property "Reference" "S13"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 16 "matrix_index_home")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 16 "matrix_index_home")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 16 "matrix_index_home"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 16 "matrix_index_home"))
+    
+  )
+    
+	(segment
+		(start 102.158 94.247)
+		(end 104.037 92.368)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 16)
+	)
+	(segment
+		(start 104.037 92.368)
+		(end 108 92.368)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 108 92.368)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 108 92.368)
+		(end 111.963 92.36749999999999)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 111.963 92.368)
+		(end 113.842 94.247)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 108 93.39699999999999)
+    (end 109.029 92.368)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 16)
+  )
+  (segment
+    (start 112.166 92.368)
+    (end 115.085 95.28699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 16)
+  )
+  (segment
+    (start 115.085 95.28699999999999)
+    (end 115.085 96.78699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 16)
+  )
+  (segment
+    (start 109.029 92.368)
+    (end 112.166 92.368)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 16)
+  )
+  (via
+    (at 108 93.39699999999999)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 16)
+  )
+  (segment
+    (start 103.834 92.368)
+    (end 106.971 92.368)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 16)
+  )
+  (segment
+    (start 100.915 96.78699999999999)
+    (end 100.915 95.28699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 16)
+  )
+  (segment
+    (start 100.915 95.28699999999999)
+    (end 103.834 92.368)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 16)
+  )
+  (segment
+    (start 106.971 92.368)
+    (end 108 93.39699999999999)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 16)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 108 80.277 0)
+    (property "Reference" "S14"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 17 "matrix_index_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 17 "matrix_index_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 17 "matrix_index_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 17 "matrix_index_top"))
+    
+  )
+    
+	(segment
+		(start 102.158 75.197)
+		(end 104.037 73.318)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 17)
+	)
+	(segment
+		(start 104.037 73.318)
+		(end 108 73.318)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 108 73.318)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 108 73.318)
+		(end 111.963 73.3175)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 111.963 73.318)
+		(end 113.842 75.197)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 108 74.34700000000001)
+    (end 109.029 73.318)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 17)
+  )
+  (segment
+    (start 112.166 73.318)
+    (end 115.085 76.237)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 17)
+  )
+  (segment
+    (start 115.085 76.237)
+    (end 115.085 77.737)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 17)
+  )
+  (segment
+    (start 109.029 73.318)
+    (end 112.166 73.318)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 17)
+  )
+  (via
+    (at 108 74.34700000000001)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 17)
+  )
+  (segment
+    (start 103.834 73.318)
+    (end 106.971 73.318)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 17)
+  )
+  (segment
+    (start 100.915 77.737)
+    (end 100.915 76.237)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 17)
+  )
+  (segment
+    (start 100.915 76.237)
+    (end 103.834 73.318)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 17)
+  )
+  (segment
+    (start 106.971 73.318)
+    (end 108 74.34700000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 17)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 108 61.227000000000004 0)
+    (property "Reference" "S15"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 18 "matrix_index_very_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 18 "matrix_index_very_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 18 "matrix_index_very_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 18 "matrix_index_very_top"))
+    
+  )
+    
+	(segment
+		(start 102.158 56.147000000000006)
+		(end 104.037 54.268)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 18)
+	)
+	(segment
+		(start 104.037 54.268)
+		(end 108 54.268)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 108 54.268)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 108 54.268)
+		(end 111.963 54.267500000000005)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 111.963 54.268)
+		(end 113.842 56.147000000000006)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 108 55.297000000000004)
+    (end 109.029 54.268)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 18)
+  )
+  (segment
+    (start 112.166 54.268)
+    (end 115.085 57.187000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 18)
+  )
+  (segment
+    (start 115.085 57.187000000000005)
+    (end 115.085 58.687000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 18)
+  )
+  (segment
+    (start 109.029 54.268)
+    (end 112.166 54.268)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 18)
+  )
+  (via
+    (at 108 55.297000000000004)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 18)
+  )
+  (segment
+    (start 103.834 54.268)
+    (end 106.971 54.268)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 18)
+  )
+  (segment
+    (start 100.915 58.687000000000005)
+    (end 100.915 57.187000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 18)
+  )
+  (segment
+    (start 100.915 57.187000000000005)
+    (end 103.834 54.268)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 18)
+  )
+  (segment
+    (start 106.971 54.268)
+    (end 108 55.297000000000004)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 18)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 127 140.2845 0)
+    (property "Reference" "S16"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 19 "matrix_inner_very_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 19 "matrix_inner_very_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 19 "matrix_inner_very_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 19 "matrix_inner_very_bottom"))
+    
+  )
+    
+	(segment
+		(start 121.158 135.2045)
+		(end 123.037 133.3255)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 19)
+	)
+	(segment
+		(start 123.037 133.3255)
+		(end 127 133.3255)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 127 133.3255)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 127 133.3255)
+		(end 130.963 133.32500000000002)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 130.963 133.3255)
+		(end 132.842 135.2045)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 127 134.3545)
+    (end 128.029 133.3255)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 19)
+  )
+  (segment
+    (start 131.166 133.3255)
+    (end 134.085 136.24450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 19)
+  )
+  (segment
+    (start 134.085 136.24450000000002)
+    (end 134.085 137.74450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 19)
+  )
+  (segment
+    (start 128.029 133.3255)
+    (end 131.166 133.3255)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 19)
+  )
+  (via
+    (at 127 134.3545)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 19)
+  )
+  (segment
+    (start 122.834 133.3255)
+    (end 125.971 133.3255)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 19)
+  )
+  (segment
+    (start 119.915 137.74450000000002)
+    (end 119.915 136.24450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 19)
+  )
+  (segment
+    (start 119.915 136.24450000000002)
+    (end 122.834 133.3255)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 19)
+  )
+  (segment
+    (start 125.971 133.3255)
+    (end 127 134.3545)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 19)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 127 121.23450000000001 0)
+    (property "Reference" "S17"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 20 "matrix_inner_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 20 "matrix_inner_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 20 "matrix_inner_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 20 "matrix_inner_bottom"))
+    
+  )
+    
+	(segment
+		(start 121.158 116.15450000000001)
+		(end 123.037 114.27550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 20)
+	)
+	(segment
+		(start 123.037 114.27550000000001)
+		(end 127 114.27550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 127 114.27550000000001)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 127 114.27550000000001)
+		(end 130.963 114.275)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 130.963 114.27550000000001)
+		(end 132.842 116.15450000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 127 115.30450000000002)
+    (end 128.029 114.27550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 20)
+  )
+  (segment
+    (start 131.166 114.27550000000001)
+    (end 134.085 117.1945)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 20)
+  )
+  (segment
+    (start 134.085 117.1945)
+    (end 134.085 118.6945)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 20)
+  )
+  (segment
+    (start 128.029 114.27550000000001)
+    (end 131.166 114.27550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 20)
+  )
+  (via
+    (at 127 115.30450000000002)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 20)
+  )
+  (segment
+    (start 122.834 114.27550000000001)
+    (end 125.971 114.27550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 20)
+  )
+  (segment
+    (start 119.915 118.6945)
+    (end 119.915 117.1945)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 20)
+  )
+  (segment
+    (start 119.915 117.1945)
+    (end 122.834 114.27550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 20)
+  )
+  (segment
+    (start 125.971 114.27550000000001)
+    (end 127 115.30450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 20)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 127 102.18450000000001 0)
+    (property "Reference" "S18"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 21 "matrix_inner_home")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 21 "matrix_inner_home")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 21 "matrix_inner_home"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 21 "matrix_inner_home"))
+    
+  )
+    
+	(segment
+		(start 121.158 97.10450000000002)
+		(end 123.037 95.22550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 21)
+	)
+	(segment
+		(start 123.037 95.22550000000001)
+		(end 127 95.22550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 127 95.22550000000001)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 127 95.22550000000001)
+		(end 130.963 95.22500000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 130.963 95.22550000000001)
+		(end 132.842 97.10450000000002)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 127 96.25450000000001)
+    (end 128.029 95.22550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 21)
+  )
+  (segment
+    (start 131.166 95.22550000000001)
+    (end 134.085 98.14450000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 21)
+  )
+  (segment
+    (start 134.085 98.14450000000001)
+    (end 134.085 99.64450000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 21)
+  )
+  (segment
+    (start 128.029 95.22550000000001)
+    (end 131.166 95.22550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 21)
+  )
+  (via
+    (at 127 96.25450000000001)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 21)
+  )
+  (segment
+    (start 122.834 95.22550000000001)
+    (end 125.971 95.22550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 21)
+  )
+  (segment
+    (start 119.915 99.64450000000001)
+    (end 119.915 98.14450000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 21)
+  )
+  (segment
+    (start 119.915 98.14450000000001)
+    (end 122.834 95.22550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 21)
+  )
+  (segment
+    (start 125.971 95.22550000000001)
+    (end 127 96.25450000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 21)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 127 83.13450000000002 0)
+    (property "Reference" "S19"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 22 "matrix_inner_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 22 "matrix_inner_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 22 "matrix_inner_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 22 "matrix_inner_top"))
+    
+  )
+    
+	(segment
+		(start 121.158 78.05450000000002)
+		(end 123.037 76.17550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 22)
+	)
+	(segment
+		(start 123.037 76.17550000000001)
+		(end 127 76.17550000000001)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 127 76.17550000000001)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 127 76.17550000000001)
+		(end 130.963 76.17500000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 130.963 76.17550000000001)
+		(end 132.842 78.05450000000002)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 127 77.20450000000002)
+    (end 128.029 76.17550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 22)
+  )
+  (segment
+    (start 131.166 76.17550000000001)
+    (end 134.085 79.09450000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 22)
+  )
+  (segment
+    (start 134.085 79.09450000000001)
+    (end 134.085 80.59450000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 22)
+  )
+  (segment
+    (start 128.029 76.17550000000001)
+    (end 131.166 76.17550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 22)
+  )
+  (via
+    (at 127 77.20450000000002)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 22)
+  )
+  (segment
+    (start 122.834 76.17550000000001)
+    (end 125.971 76.17550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 22)
+  )
+  (segment
+    (start 119.915 80.59450000000001)
+    (end 119.915 79.09450000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 22)
+  )
+  (segment
+    (start 119.915 79.09450000000001)
+    (end 122.834 76.17550000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 22)
+  )
+  (segment
+    (start 125.971 76.17550000000001)
+    (end 127 77.20450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 22)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 127 64.08450000000002 0)
+    (property "Reference" "S20"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 23 "matrix_inner_very_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 23 "matrix_inner_very_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 23 "matrix_inner_very_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 23 "matrix_inner_very_top"))
+    
+  )
+    
+	(segment
+		(start 121.158 59.00450000000002)
+		(end 123.037 57.12550000000002)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 23)
+	)
+	(segment
+		(start 123.037 57.12550000000002)
+		(end 127 57.12550000000002)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 127 57.12550000000002)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 127 57.12550000000002)
+		(end 130.963 57.12500000000002)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 130.963 57.12550000000002)
+		(end 132.842 59.00450000000002)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 127 58.15450000000002)
+    (end 128.029 57.12550000000002)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 23)
+  )
+  (segment
+    (start 131.166 57.12550000000002)
+    (end 134.085 60.04450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 23)
+  )
+  (segment
+    (start 134.085 60.04450000000002)
+    (end 134.085 61.54450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 23)
+  )
+  (segment
+    (start 128.029 57.12550000000002)
+    (end 131.166 57.12550000000002)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 23)
+  )
+  (via
+    (at 127 58.15450000000002)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 23)
+  )
+  (segment
+    (start 122.834 57.12550000000002)
+    (end 125.971 57.12550000000002)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 23)
+  )
+  (segment
+    (start 119.915 61.54450000000002)
+    (end 119.915 60.04450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 23)
+  )
+  (segment
+    (start 119.915 60.04450000000002)
+    (end 122.834 57.12550000000002)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 23)
+  )
+  (segment
+    (start 125.971 57.12550000000002)
+    (end 127 58.15450000000002)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 23)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 32 125 0)
+    (property "Reference" "S21"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 24 "pinky_left_pinky_pinky_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 24 "pinky_left_pinky_pinky_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 24 "pinky_left_pinky_pinky_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 24 "pinky_left_pinky_pinky_bottom"))
+    
+  )
+    
+	(segment
+		(start 26.158 119.92)
+		(end 28.037 118.041)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 24)
+	)
+	(segment
+		(start 28.037 118.041)
+		(end 32 118.041)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 32 118.041)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 32 118.041)
+		(end 35.963 118.0405)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 35.963 118.041)
+		(end 37.842 119.92)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 32 119.07)
+    (end 33.028999999999996 118.041)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 24)
+  )
+  (segment
+    (start 36.166 118.041)
+    (end 39.085 120.96)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 24)
+  )
+  (segment
+    (start 39.085 120.96)
+    (end 39.085 122.46)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 24)
+  )
+  (segment
+    (start 33.028999999999996 118.041)
+    (end 36.166 118.041)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 24)
+  )
+  (via
+    (at 32 119.07)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 24)
+  )
+  (segment
+    (start 27.834 118.041)
+    (end 30.971 118.041)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 24)
+  )
+  (segment
+    (start 24.915 122.46)
+    (end 24.915 120.96)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 24)
+  )
+  (segment
+    (start 24.915 120.96)
+    (end 27.834 118.041)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 24)
+  )
+  (segment
+    (start 30.971 118.041)
+    (end 32 119.07)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 24)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 32 105.95 0)
+    (property "Reference" "S22"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 25 "pinky_left_pinky_pinky_home_row")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 25 "pinky_left_pinky_pinky_home_row")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 25 "pinky_left_pinky_pinky_home_row"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 25 "pinky_left_pinky_pinky_home_row"))
+    
+  )
+    
+	(segment
+		(start 26.158 100.87)
+		(end 28.037 98.991)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 25)
+	)
+	(segment
+		(start 28.037 98.991)
+		(end 32 98.991)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 32 98.991)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 32 98.991)
+		(end 35.963 98.9905)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 35.963 98.991)
+		(end 37.842 100.87)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 32 100.02000000000001)
+    (end 33.028999999999996 98.991)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 25)
+  )
+  (segment
+    (start 36.166 98.991)
+    (end 39.085 101.91)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 25)
+  )
+  (segment
+    (start 39.085 101.91)
+    (end 39.085 103.41)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 25)
+  )
+  (segment
+    (start 33.028999999999996 98.991)
+    (end 36.166 98.991)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 25)
+  )
+  (via
+    (at 32 100.02000000000001)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 25)
+  )
+  (segment
+    (start 27.834 98.991)
+    (end 30.971 98.991)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 25)
+  )
+  (segment
+    (start 24.915 103.41)
+    (end 24.915 101.91)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 25)
+  )
+  (segment
+    (start 24.915 101.91)
+    (end 27.834 98.991)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 25)
+  )
+  (segment
+    (start 30.971 98.991)
+    (end 32 100.02000000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 25)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 32 86.9 0)
+    (property "Reference" "S23"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 26 "pinky_left_pinky_pinky_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 26 "pinky_left_pinky_pinky_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 26 "pinky_left_pinky_pinky_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 26 "pinky_left_pinky_pinky_top"))
+    
+  )
+    
+	(segment
+		(start 26.158 81.82000000000001)
+		(end 28.037 79.941)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 26)
+	)
+	(segment
+		(start 28.037 79.941)
+		(end 32 79.941)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 32 79.941)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 32 79.941)
+		(end 35.963 79.9405)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 35.963 79.941)
+		(end 37.842 81.82000000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 32 80.97)
+    (end 33.028999999999996 79.941)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 26)
+  )
+  (segment
+    (start 36.166 79.941)
+    (end 39.085 82.86)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 26)
+  )
+  (segment
+    (start 39.085 82.86)
+    (end 39.085 84.36)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 26)
+  )
+  (segment
+    (start 33.028999999999996 79.941)
+    (end 36.166 79.941)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 26)
+  )
+  (via
+    (at 32 80.97)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 26)
+  )
+  (segment
+    (start 27.834 79.941)
+    (end 30.971 79.941)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 26)
+  )
+  (segment
+    (start 24.915 84.36)
+    (end 24.915 82.86)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 26)
+  )
+  (segment
+    (start 24.915 82.86)
+    (end 27.834 79.941)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 26)
+  )
+  (segment
+    (start 30.971 79.941)
+    (end 32 80.97)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 26)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 32 67.85000000000001 0)
+    (property "Reference" "S24"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 27 "pinky_left_pinky_pinky_very_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 27 "pinky_left_pinky_pinky_very_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 27 "pinky_left_pinky_pinky_very_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 27 "pinky_left_pinky_pinky_very_top"))
+    
+  )
+    
+	(segment
+		(start 26.158 62.77000000000001)
+		(end 28.037 60.891000000000005)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 27)
+	)
+	(segment
+		(start 28.037 60.891000000000005)
+		(end 32 60.891000000000005)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 32 60.891000000000005)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 32 60.891000000000005)
+		(end 35.963 60.89050000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 35.963 60.891000000000005)
+		(end 37.842 62.77000000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 32 61.92000000000001)
+    (end 33.028999999999996 60.891000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 27)
+  )
+  (segment
+    (start 36.166 60.891000000000005)
+    (end 39.085 63.81000000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 27)
+  )
+  (segment
+    (start 39.085 63.81000000000001)
+    (end 39.085 65.31)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 27)
+  )
+  (segment
+    (start 33.028999999999996 60.891000000000005)
+    (end 36.166 60.891000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 27)
+  )
+  (via
+    (at 32 61.92000000000001)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 27)
+  )
+  (segment
+    (start 27.834 60.891000000000005)
+    (end 30.971 60.891000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 27)
+  )
+  (segment
+    (start 24.915 65.31)
+    (end 24.915 63.81000000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 27)
+  )
+  (segment
+    (start 24.915 63.81000000000001)
+    (end 27.834 60.891000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 27)
+  )
+  (segment
+    (start 30.971 60.891000000000005)
+    (end 32 61.92000000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 27)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 51 125 0)
+    (property "Reference" "S25"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 28 "pinky_pinky_pinky_bottom")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 28 "pinky_pinky_pinky_bottom")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 28 "pinky_pinky_pinky_bottom"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 28 "pinky_pinky_pinky_bottom"))
+    
+  )
+    
+	(segment
+		(start 45.158 119.92)
+		(end 47.037 118.041)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 28)
+	)
+	(segment
+		(start 47.037 118.041)
+		(end 51 118.041)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 51 118.041)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 51 118.041)
+		(end 54.963 118.0405)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 54.963 118.041)
+		(end 56.842 119.92)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 51 119.07)
+    (end 52.028999999999996 118.041)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 28)
+  )
+  (segment
+    (start 55.166 118.041)
+    (end 58.085 120.96)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 28)
+  )
+  (segment
+    (start 58.085 120.96)
+    (end 58.085 122.46)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 28)
+  )
+  (segment
+    (start 52.028999999999996 118.041)
+    (end 55.166 118.041)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 28)
+  )
+  (via
+    (at 51 119.07)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 28)
+  )
+  (segment
+    (start 46.834 118.041)
+    (end 49.971000000000004 118.041)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 28)
+  )
+  (segment
+    (start 43.915 122.46)
+    (end 43.915 120.96)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 28)
+  )
+  (segment
+    (start 43.915 120.96)
+    (end 46.834 118.041)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 28)
+  )
+  (segment
+    (start 49.971000000000004 118.041)
+    (end 51 119.07)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 28)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 51 105.95 0)
+    (property "Reference" "S26"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 29 "pinky_pinky_pinky_home_row")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 29 "pinky_pinky_pinky_home_row")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 29 "pinky_pinky_pinky_home_row"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 29 "pinky_pinky_pinky_home_row"))
+    
+  )
+    
+	(segment
+		(start 45.158 100.87)
+		(end 47.037 98.991)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 29)
+	)
+	(segment
+		(start 47.037 98.991)
+		(end 51 98.991)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 51 98.991)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 51 98.991)
+		(end 54.963 98.9905)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 54.963 98.991)
+		(end 56.842 100.87)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 51 100.02000000000001)
+    (end 52.028999999999996 98.991)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 29)
+  )
+  (segment
+    (start 55.166 98.991)
+    (end 58.085 101.91)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 29)
+  )
+  (segment
+    (start 58.085 101.91)
+    (end 58.085 103.41)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 29)
+  )
+  (segment
+    (start 52.028999999999996 98.991)
+    (end 55.166 98.991)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 29)
+  )
+  (via
+    (at 51 100.02000000000001)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 29)
+  )
+  (segment
+    (start 46.834 98.991)
+    (end 49.971000000000004 98.991)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 29)
+  )
+  (segment
+    (start 43.915 103.41)
+    (end 43.915 101.91)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 29)
+  )
+  (segment
+    (start 43.915 101.91)
+    (end 46.834 98.991)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 29)
+  )
+  (segment
+    (start 49.971000000000004 98.991)
+    (end 51 100.02000000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 29)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 51 86.9 0)
+    (property "Reference" "S27"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 30 "pinky_pinky_pinky_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 30 "pinky_pinky_pinky_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 30 "pinky_pinky_pinky_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 30 "pinky_pinky_pinky_top"))
+    
+  )
+    
+	(segment
+		(start 45.158 81.82000000000001)
+		(end 47.037 79.941)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 30)
+	)
+	(segment
+		(start 47.037 79.941)
+		(end 51 79.941)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 51 79.941)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 51 79.941)
+		(end 54.963 79.9405)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 54.963 79.941)
+		(end 56.842 81.82000000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 51 80.97)
+    (end 52.028999999999996 79.941)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 30)
+  )
+  (segment
+    (start 55.166 79.941)
+    (end 58.085 82.86)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 30)
+  )
+  (segment
+    (start 58.085 82.86)
+    (end 58.085 84.36)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 30)
+  )
+  (segment
+    (start 52.028999999999996 79.941)
+    (end 55.166 79.941)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 30)
+  )
+  (via
+    (at 51 80.97)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 30)
+  )
+  (segment
+    (start 46.834 79.941)
+    (end 49.971000000000004 79.941)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 30)
+  )
+  (segment
+    (start 43.915 84.36)
+    (end 43.915 82.86)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 30)
+  )
+  (segment
+    (start 43.915 82.86)
+    (end 46.834 79.941)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 30)
+  )
+  (segment
+    (start 49.971000000000004 79.941)
+    (end 51 80.97)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 30)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 51 67.85000000000001 0)
+    (property "Reference" "S28"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 0)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 0)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 0) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 31 "pinky_pinky_pinky_very_top")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 0)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 31 "pinky_pinky_pinky_very_top")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 31 "pinky_pinky_pinky_very_top"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 31 "pinky_pinky_pinky_very_top"))
+    
+  )
+    
+	(segment
+		(start 45.158 62.77000000000001)
+		(end 47.037 60.891000000000005)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 31)
+	)
+	(segment
+		(start 47.037 60.891000000000005)
+		(end 51 60.891000000000005)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 51 60.891000000000005)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 51 60.891000000000005)
+		(end 54.963 60.89050000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 54.963 60.891000000000005)
+		(end 56.842 62.77000000000001)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 51 61.92000000000001)
+    (end 52.028999999999996 60.891000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 31)
+  )
+  (segment
+    (start 55.166 60.891000000000005)
+    (end 58.085 63.81000000000001)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 31)
+  )
+  (segment
+    (start 58.085 63.81000000000001)
+    (end 58.085 65.31)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 31)
+  )
+  (segment
+    (start 52.028999999999996 60.891000000000005)
+    (end 55.166 60.891000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 31)
+  )
+  (via
+    (at 51 61.92000000000001)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 31)
+  )
+  (segment
+    (start 46.834 60.891000000000005)
+    (end 49.971000000000004 60.891000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 31)
+  )
+  (segment
+    (start 43.915 65.31)
+    (end 43.915 63.81000000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 31)
+  )
+  (segment
+    (start 43.915 63.81000000000001)
+    (end 46.834 60.891000000000005)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 31)
+  )
+  (segment
+    (start 49.971000000000004 60.891000000000005)
+    (end 51 61.92000000000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 31)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 145.1475 156.477 -10)
+    (property "Reference" "S29"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 -10)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 -10)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 -10)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 -10) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 -10)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 32 "thumb_tucky")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 -10)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 -10)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 32 "thumb_tucky")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 32 "thumb_tucky"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 32 "thumb_tucky"))
+    
+  )
+    
+	(segment
+		(start 140.2763858 150.459724)
+		(end 142.4531245 148.93555510000002)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 32)
+	)
+	(segment
+		(start 142.4531245 148.93555510000002)
+		(end 146.35591770000002 149.6237228)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 146.35591770000002 149.6237228)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 146.35591770000002 149.6237228)
+		(end 150.2587976 150.3113982)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 150.25871080000002 150.3118906)
+		(end 151.7828796 152.4886293)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 146.17723370000002 150.63709)
+    (end 147.3692848 149.8024068)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 32)
+  )
+  (segment
+    (start 150.45862680000002 150.3471412)
+    (end 152.8264016 153.728674)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 32)
+  )
+  (segment
+    (start 152.8264016 153.728674)
+    (end 152.5659293 155.20588560000002)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 32)
+  )
+  (segment
+    (start 147.3692848 149.8024068)
+    (end 150.45862680000002 150.3471412)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 32)
+  )
+  (via
+    (at 146.17723370000002 150.63709)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 32)
+  )
+  (segment
+    (start 142.2532086 148.9003045)
+    (end 145.34255050000002 149.44503890000001)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 32)
+  )
+  (segment
+    (start 138.61120340000002 152.745291)
+    (end 138.8716757 151.2680793)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 32)
+  )
+  (segment
+    (start 138.8716757 151.2680793)
+    (end 142.2532086 148.9003045)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 32)
+  )
+  (segment
+    (start 145.34255050000002 149.44503890000001)
+    (end 146.17723370000002 150.63709)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 32)
+  )
+    
+
+  (footprint "ceoloide:switch_mx"
+    (layer "B.Cu")
+    (at 165.53181560000002 162.90415000000002 -25)
+    (property "Reference" "S30"
+      (at 0 -7.5 180)
+      (layer "B.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    
+    (pad "" np_thru_hole circle 
+      (at 0 0 -25)
+      (size 4.1 4.1)
+      (drill 4.1)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at 5.08 0 -25)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    (pad "" np_thru_hole circle 
+      (at -5.08 0 -25)
+      (size 1.9 1.9)
+      (drill 1.9)
+      (layers "*.Cu" "*.Mask")
+      
+    )
+    
+    (fp_rect (start 9 9) (end -9 -9) (layer "Dwgs.User") (stroke (width 0.15) (type solid)) (fill none))
+    
+		(pad "" np_thru_hole circle (at -2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at 3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect (at 7.085 -2.54 -25) (size 2.55 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND"))
+		(pad "2" smd roundrect
+      (at -5.842 -5.08 -25)
+      (size 2.55 2.5)
+      (layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_right)
+      (net 33 "thumb_reachy")
+    )
+    
+		(pad "" np_thru_hole circle (at 2.54 -5.08 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "" np_thru_hole circle (at -3.81 -2.54 180) (size 3 3) (drill 3) (layers "F&B.Cu" "*.Mask"))
+		(pad "1" smd rect
+      (at -7.085 -2.54 -25)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+      (net 1 "GND")
+    )
+		(pad "2" smd roundrect
+      (at 5.842 -5.08 -25)
+      (size 2.55 2.5)
+      (layers "B.Cu" "B.Paste" "B.Mask")
+			(roundrect_rratio 0)
+			(chamfer_ratio 0.2)
+			(chamfer bottom_left)
+      (net 33 "thumb_reachy")
+    )
+    
+		(fp_line (start 1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start 0 -2.52) (end -1.88 -2.52) (stroke (width 0.1) (type default)) (layer "B.SilkS"))
+		(fp_line (start -1.22 -3.77) (end 0 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+		(fp_line (start 0 -2.52) (end 1.88 -2.52) (stroke (width 0.1) (type default)) (layer "F.SilkS"))
+    
+    (pad "1" thru_hole circle (at 2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at -3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 33 "thumb_reachy"))
+    
+    (pad "1" thru_hole circle (at -2.54 5.08) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 1 "GND"))
+    (pad "2" thru_hole circle (at 3.81 2.54) (size 2.286 2.286) (drill 1.4986) (layers "F&B.Cu" "*.Mask") (net 33 "thumb_reachy"))
+    
+  )
+    
+	(segment
+		(start 162.38406630000003 155.8311706)
+		(end 164.88111830000003 154.92231790000002)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 33)
+	)
+	(segment
+		(start 164.88111830000003 154.92231790000002)
+		(end 168.47281610000002 156.5971541)
+		(width 0.2)
+    (locked no)
+		(layer "F.Cu")
+		(net 1)
+	)
+	(via
+		(at 168.47281610000002 156.5971541)
+		(size 0.6)
+    (drill 0.3)
+		(layers "F.Cu" "B.Cu")
+    (locked no)
+		(net 1)
+	)
+	(segment
+		(start 168.47281610000002 156.5971541)
+		(end 172.06472520000003 158.27153710000002)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+	)
+	(segment
+		(start 172.06451380000001 158.27199030000003)
+		(end 172.97336650000003 160.76904230000002)
+		(width 0.2)
+    (locked no)
+		(layer "B.Cu")
+		(net 1)
+  )
+	(segment
+    (start 168.03794190000002 157.5297448)
+    (end 169.4054068 157.0320283)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 33)
+  )
+  (segment
+    (start 172.2484943 158.35778180000003)
+    (end 173.66038400000002 162.2369169)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 33)
+  )
+  (segment
+    (start 173.66038400000002 162.2369169)
+    (end 173.0264567 163.5963786)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 33)
+  )
+  (segment
+    (start 169.4054068 157.0320283)
+    (end 172.2484943 158.35778180000003)
+    (width 0.2)
+    (locked no)
+    (layer "F.Cu")
+    (net 33)
+  )
+  (via
+    (at 168.03794190000002 157.5297448)
+		(size 0.6)
+    (drill 0.3)
+    (layers "F.Cu" "B.Cu")
+    (locked no)
+    (net 33)
+  )
+  (segment
+    (start 164.6971378 154.83652640000003)
+    (end 167.54022540000003 156.16227990000002)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 33)
+  )
+  (segment
+    (start 160.18407530000002 157.6078778)
+    (end 160.81800270000002 156.2484162)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 33)
+  )
+  (segment
+    (start 160.81800270000002 156.2484162)
+    (end 164.6971378 154.83652640000003)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 33)
+  )
+  (segment
+    (start 167.54022540000003 156.16227990000002)
+    (end 168.03794190000002 157.5297448)
+    (width 0.2)
+    (locked no)
+    (layer "B.Cu")
+    (net 33)
+  )
+    
+
+    
+    
+  (footprint "ceoloide:mcu_nice_nano"
+    (layer "F.Cu")
+    (at 146.05 92.65950000000001 0)
+    (property "Reference" "MCU1"
+      (at 0 -15 0)
+      (layer "F.SilkS")
+      hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    (attr exclude_from_pos_files exclude_from_bom)
+
+    
+    (fp_line (start 3.556 -18.034) (end 3.556 -16.51) (layer "Dwgs.User") (stroke (width 0.15) (type solid)))
+    (fp_line (start -3.81 -16.51) (end -3.81 -18.034) (layer "Dwgs.User") (stroke (width 0.15) (type solid)))
+    (fp_line (start -3.81 -18.034) (end 3.556 -18.034) (layer "Dwgs.User") (stroke (width 0.15) (type solid)))
+
+
+  
+    (fp_line (start -8.89 -16.51) (end 8.89 -16.51) (layer "Dwgs.User") (stroke (width 0.15) (type solid)))
+    (fp_line (start -8.89 -16.51) (end -8.89 16.57) (layer "Dwgs.User") (stroke (width 0.15) (type solid)))
+    (fp_line (start 8.89 -16.51) (end 8.89 16.57) (layer "Dwgs.User") (stroke (width 0.15) (type solid)))
+    (fp_line (start -8.89 16.57) (end 8.89 16.57) (layer "Dwgs.User") (stroke (width 0.15) (type solid)))
+    
+    
+    
+    (pad "24" thru_hole circle (at -7.62 -12.7 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 44 "MCU1_24"))
+    (pad "1" thru_hole circle (at 7.62 -12.7 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 45 "MCU1_1"))
+      
+    
+    (pad "124" thru_hole circle (at -3.4 -12.7 0) (size 0.8 0.8) (drill 0.4) (layers "*.Cu" "*.Mask") (net 34 "RAW"))
+    (pad "101" thru_hole circle (at 3.4 -12.7 0) (size 0.8 0.8) (drill 0.4) (layers "*.Cu" "*.Mask") (net 21 "matrix_inner_home"))
+      
+    
+    (pad "24" smd custom (at -5.5 -12.7 0) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 44 "MCU1_24")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 -0.625) (xy -0.25 -0.625) (xy 0.25 0) (xy -0.25 0.625) (xy -0.5 0.625)
+      ) (width 0) (fill yes))
+    ))
+    (pad "124" smd custom (at -4.775 -12.7 0) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 34 "RAW")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 -0.625) (xy 0.5 -0.625) (xy 0.5 0.625) (xy -0.65 0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "101" smd custom (at 4.775 -12.7 180) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 21 "matrix_inner_home")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 -0.625) (xy 0.5 -0.625) (xy 0.5 0.625) (xy -0.65 0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+    (pad "1" smd custom (at 5.5 -12.7 180) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 45 "MCU1_1")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 -0.625) (xy -0.25 -0.625) (xy 0.25 0) (xy -0.25 0.625) (xy -0.5 0.625)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "24" smd custom (at -5.5 -12.7 0) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 44 "MCU1_24")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 0.625) (xy -0.25 0.625) (xy 0.25 0) (xy -0.25 -0.625) (xy -0.5 -0.625)
+      ) (width 0) (fill yes))
+    ))
+
+    (pad "101" smd custom (at -4.775 -12.7 0) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 21 "matrix_inner_home")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 0.625) (xy 0.5 0.625) (xy 0.5 -0.625) (xy -0.65 -0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "124" smd custom (at 4.775 -12.7 180) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 34 "RAW")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 0.625) (xy 0.5 0.625) (xy 0.5 -0.625) (xy -0.65 -0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+    (pad "1" smd custom (at 5.5 -12.7 180) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 45 "MCU1_1")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 0.625) (xy -0.25 0.625) (xy 0.25 0) (xy -0.25 -0.625) (xy -0.5 -0.625)
+      ) (width 0) (fill yes))
+    ))
+        
+    (fp_text user "RAW" (at -1.45 -12.7 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P1" (at 2.04 -12.7 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P1" (at -2.04 -12.7 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "RAW" (at 1.45 -12.7 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (fp_text user "RAW" (at -3.262 -13.5 0) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)))
+    )
+    (fp_text user "P1" (at 3.262 -13.5 0) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)))
+    )
+
+    
+    (fp_text user "RAW" (at -3.262 -13.5 180) (layer "B.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)) (justify mirror))
+    )
+    (fp_text user "P1" (at 3.262 -13.5 180) (layer "B.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)) (justify mirror))
+    )
+          
+    
+    (pad "23" thru_hole circle (at -7.62 -10.16 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 46 "MCU1_23"))
+    (pad "2" thru_hole circle (at 7.62 -10.16 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 47 "MCU1_2"))
+      
+    
+    (pad "123" thru_hole circle (at -3.4 -10.16 0) (size 0.8 0.8) (drill 0.4) (layers "*.Cu" "*.Mask") (net 1 "GND"))
+    (pad "102" thru_hole circle (at 3.4 -10.16 0) (size 0.8 0.8) (drill 0.4) (layers "*.Cu" "*.Mask") (net 38 "P0"))
+      
+    
+    (pad "23" smd custom (at -5.5 -10.16 0) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 46 "MCU1_23")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 -0.625) (xy -0.25 -0.625) (xy 0.25 0) (xy -0.25 0.625) (xy -0.5 0.625)
+      ) (width 0) (fill yes))
+    ))
+    (pad "123" smd custom (at -4.775 -10.16 0) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 -0.625) (xy 0.5 -0.625) (xy 0.5 0.625) (xy -0.65 0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "102" smd custom (at 4.775 -10.16 180) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 38 "P0")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 -0.625) (xy 0.5 -0.625) (xy 0.5 0.625) (xy -0.65 0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+    (pad "2" smd custom (at 5.5 -10.16 180) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 47 "MCU1_2")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 -0.625) (xy -0.25 -0.625) (xy 0.25 0) (xy -0.25 0.625) (xy -0.5 0.625)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "23" smd custom (at -5.5 -10.16 0) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 46 "MCU1_23")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 0.625) (xy -0.25 0.625) (xy 0.25 0) (xy -0.25 -0.625) (xy -0.5 -0.625)
+      ) (width 0) (fill yes))
+    ))
+
+    (pad "102" smd custom (at -4.775 -10.16 0) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 38 "P0")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 0.625) (xy 0.5 0.625) (xy 0.5 -0.625) (xy -0.65 -0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "123" smd custom (at 4.775 -10.16 180) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 1 "GND")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 0.625) (xy 0.5 0.625) (xy 0.5 -0.625) (xy -0.65 -0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+    (pad "2" smd custom (at 5.5 -10.16 180) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 47 "MCU1_2")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 0.625) (xy -0.25 0.625) (xy 0.25 0) (xy -0.25 -0.625) (xy -0.5 -0.625)
+      ) (width 0) (fill yes))
+    ))
+        
+    (fp_text user "GND" (at -1.45 -10.16 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P0" (at 2.04 -10.16 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P0" (at -2.04 -10.16 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "GND" (at 1.45 -10.16 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (fp_text user "GND" (at -3.262 -10.96 0) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)))
+    )
+    (fp_text user "P0" (at 3.262 -10.96 0) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)))
+    )
+
+    
+    (fp_text user "GND" (at -3.262 -10.96 180) (layer "B.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)) (justify mirror))
+    )
+    (fp_text user "P0" (at 3.262 -10.96 180) (layer "B.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)) (justify mirror))
+    )
+          
+    
+    (pad "22" thru_hole circle (at -7.62 -7.619999999999999 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 48 "MCU1_22"))
+    (pad "3" thru_hole circle (at 7.62 -7.619999999999999 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 49 "MCU1_3"))
+      
+    
+    (pad "122" thru_hole circle (at -3.4 -7.619999999999999 0) (size 0.8 0.8) (drill 0.4) (layers "*.Cu" "*.Mask") (net 35 "RST"))
+    (pad "103" thru_hole circle (at 3.4 -7.619999999999999 0) (size 0.8 0.8) (drill 0.4) (layers "*.Cu" "*.Mask") (net 1 "GND"))
+      
+    
+    (pad "22" smd custom (at -5.5 -7.619999999999999 0) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 48 "MCU1_22")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 -0.625) (xy -0.25 -0.625) (xy 0.25 0) (xy -0.25 0.625) (xy -0.5 0.625)
+      ) (width 0) (fill yes))
+    ))
+    (pad "122" smd custom (at -4.775 -7.619999999999999 0) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 35 "RST")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 -0.625) (xy 0.5 -0.625) (xy 0.5 0.625) (xy -0.65 0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "103" smd custom (at 4.775 -7.619999999999999 180) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 -0.625) (xy 0.5 -0.625) (xy 0.5 0.625) (xy -0.65 0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+    (pad "3" smd custom (at 5.5 -7.619999999999999 180) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 49 "MCU1_3")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 -0.625) (xy -0.25 -0.625) (xy 0.25 0) (xy -0.25 0.625) (xy -0.5 0.625)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "22" smd custom (at -5.5 -7.619999999999999 0) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 48 "MCU1_22")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 0.625) (xy -0.25 0.625) (xy 0.25 0) (xy -0.25 -0.625) (xy -0.5 -0.625)
+      ) (width 0) (fill yes))
+    ))
+
+    (pad "103" smd custom (at -4.775 -7.619999999999999 0) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 1 "GND")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 0.625) (xy 0.5 0.625) (xy 0.5 -0.625) (xy -0.65 -0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "122" smd custom (at 4.775 -7.619999999999999 180) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 35 "RST")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 0.625) (xy 0.5 0.625) (xy 0.5 -0.625) (xy -0.65 -0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+    (pad "3" smd custom (at 5.5 -7.619999999999999 180) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 49 "MCU1_3")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 0.625) (xy -0.25 0.625) (xy 0.25 0) (xy -0.25 -0.625) (xy -0.5 -0.625)
+      ) (width 0) (fill yes))
+    ))
+        
+    (fp_text user "RST" (at -1.45 -7.619999999999999 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "GND" (at 1.45 -7.619999999999999 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "GND" (at -1.45 -7.619999999999999 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "RST" (at 1.45 -7.619999999999999 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (fp_text user "RST" (at -3.262 -8.42 0) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)))
+    )
+    (fp_text user "GND" (at 3.262 -8.42 0) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)))
+    )
+
+    
+    (fp_text user "RST" (at -3.262 -8.42 180) (layer "B.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)) (justify mirror))
+    )
+    (fp_text user "GND" (at 3.262 -8.42 180) (layer "B.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)) (justify mirror))
+    )
+          
+    
+    (pad "21" thru_hole circle (at -7.62 -5.079999999999999 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 50 "MCU1_21"))
+    (pad "4" thru_hole circle (at 7.62 -5.079999999999999 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 51 "MCU1_4"))
+      
+    
+    (pad "121" thru_hole circle (at -3.4 -5.079999999999999 0) (size 0.8 0.8) (drill 0.4) (layers "*.Cu" "*.Mask") (net 36 "VCC"))
+    (pad "104" thru_hole circle (at 3.4 -5.079999999999999 0) (size 0.8 0.8) (drill 0.4) (layers "*.Cu" "*.Mask") (net 1 "GND"))
+      
+    
+    (pad "21" smd custom (at -5.5 -5.079999999999999 0) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 50 "MCU1_21")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 -0.625) (xy -0.25 -0.625) (xy 0.25 0) (xy -0.25 0.625) (xy -0.5 0.625)
+      ) (width 0) (fill yes))
+    ))
+    (pad "121" smd custom (at -4.775 -5.079999999999999 0) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 36 "VCC")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 -0.625) (xy 0.5 -0.625) (xy 0.5 0.625) (xy -0.65 0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "104" smd custom (at 4.775 -5.079999999999999 180) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 1 "GND")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 -0.625) (xy 0.5 -0.625) (xy 0.5 0.625) (xy -0.65 0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+    (pad "4" smd custom (at 5.5 -5.079999999999999 180) (size 0.2 0.2) (layers "F.Cu" "F.Paste" "F.Mask") (net 51 "MCU1_4")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 -0.625) (xy -0.25 -0.625) (xy 0.25 0) (xy -0.25 0.625) (xy -0.5 0.625)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "21" smd custom (at -5.5 -5.079999999999999 0) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 50 "MCU1_21")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 0.625) (xy -0.25 0.625) (xy 0.25 0) (xy -0.25 -0.625) (xy -0.5 -0.625)
+      ) (width 0) (fill yes))
+    ))
+
+    (pad "104" smd custom (at -4.775 -5.079999999999999 0) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 1 "GND")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 0.625) (xy 0.5 0.625) (xy 0.5 -0.625) (xy -0.65 -0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+
+    
+    (pad "121" smd custom (at 4.775 -5.079999999999999 180) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 36 "VCC")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.65 0.625) (xy 0.5 0.625) (xy 0.5 -0.625) (xy -0.65 -0.625) (xy -0.15 0)
+      ) (width 0) (fill yes))
+    ))
+    (pad "4" smd custom (at 5.5 -5.079999999999999 180) (size 0.2 0.2) (layers "B.Cu" "B.Paste" "B.Mask") (net 51 "MCU1_4")
+      (zone_connect 2)
+      (options (clearance outline) (anchor rect))
+      (primitives
+        (gr_poly (pts
+          (xy -0.5 0.625) (xy -0.25 0.625) (xy 0.25 0) (xy -0.25 -0.625) (xy -0.5 -0.625)
+      ) (width 0) (fill yes))
+    ))
+        
+    (fp_text user "VCC" (at -1.45 -5.079999999999999 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "GND" (at 1.45 -5.079999999999999 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "GND" (at -1.45 -5.079999999999999 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "VCC" (at 1.45 -5.079999999999999 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (fp_text user "VCC" (at -3.262 -5.88 0) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)))
+    )
+    (fp_text user "GND" (at 3.262 -5.88 0) (layer "F.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)))
+    )
+
+    
+    (fp_text user "VCC" (at -3.262 -5.88 180) (layer "B.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)) (justify mirror))
+    )
+    (fp_text user "GND" (at 3.262 -5.88 180) (layer "B.Fab")
+      (effects (font (size 0.5 0.5) (thickness 0.08)) (justify mirror))
+    )
+          
+    
+    (pad "20" thru_hole circle (at -7.62 -2.539999999999999 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 22 "matrix_inner_top"))
+    (pad "5" thru_hole circle (at 7.62 -2.539999999999999 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 39 "matrix_pinky_bottom"))
+      
+    (fp_text user "P21" (at -4.47 -2.539999999999999 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P2" (at 4.47 -2.539999999999999 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P2" (at -4.47 -2.539999999999999 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "P21" (at 4.47 -2.539999999999999 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (pad "19" thru_hole circle (at -7.62 0 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 17 "matrix_index_top"))
+    (pad "6" thru_hole circle (at 7.62 0 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 5 "matrix_ring_bottom"))
+      
+    (fp_text user "P20" (at -4.47 0 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P3" (at 4.47 0 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P3" (at -4.47 0 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "P20" (at 4.47 0 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (pad "18" thru_hole circle (at -7.62 2.540000000000001 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 12 "matrix_middle_top"))
+    (pad "7" thru_hole circle (at 7.62 2.540000000000001 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 10 "matrix_middle_bottom"))
+      
+    (fp_text user "P19" (at -4.47 2.540000000000001 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P4" (at 4.47 2.540000000000001 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P4" (at -4.47 2.540000000000001 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "P19" (at 4.47 2.540000000000001 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (pad "17" thru_hole circle (at -7.62 5.080000000000002 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 7 "matrix_ring_top"))
+    (pad "8" thru_hole circle (at 7.62 5.080000000000002 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 15 "matrix_index_bottom"))
+      
+    (fp_text user "P18" (at -4.47 5.080000000000002 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P5" (at 4.47 5.080000000000002 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P5" (at -4.47 5.080000000000002 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "P18" (at 4.47 5.080000000000002 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (pad "16" thru_hole circle (at -7.62 7.620000000000001 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 37 "matrix_pinky_home"))
+    (pad "9" thru_hole circle (at 7.62 7.620000000000001 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 20 "matrix_inner_bottom"))
+      
+    (fp_text user "P15" (at -4.47 7.620000000000001 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P6" (at 4.47 7.620000000000001 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P6" (at -4.47 7.620000000000001 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "P15" (at 4.47 7.620000000000001 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (pad "15" thru_hole circle (at -7.62 10.16 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 6 "matrix_ring_home"))
+    (pad "10" thru_hole circle (at 7.62 10.16 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 40 "matrix_pinky_top"))
+      
+    (fp_text user "P14" (at -4.47 10.16 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P7" (at 4.47 10.16 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P7" (at -4.47 10.16 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "P14" (at 4.47 10.16 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (pad "14" thru_hole circle (at -7.62 12.7 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 11 "matrix_middle_home"))
+    (pad "11" thru_hole circle (at 7.62 12.7 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 32 "thumb_tucky"))
+      
+    (fp_text user "P16" (at -4.47 12.7 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P8" (at 4.47 12.7 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P8" (at -4.47 12.7 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "P16" (at 4.47 12.7 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    
+    (pad "13" thru_hole circle (at -7.62 15.240000000000002 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 16 "matrix_index_home"))
+    (pad "12" thru_hole circle (at 7.62 15.240000000000002 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask") (net 33 "thumb_reachy"))
+      
+    (fp_text user "P10" (at -4.47 15.240000000000002 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P9" (at 4.47 15.240000000000002 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+            
+    (fp_text user "P9" (at -4.47 15.240000000000002 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_text user "P10" (at 4.47 15.240000000000002 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+            
+    (fp_line (start 6.29 -14.03) (end 8.95 -14.03) (layer "F.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start 6.29 -14.03) (end 6.29 16.57) (layer "F.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start 6.29 16.57) (end 8.95 16.57) (layer "F.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start -6.29 -14.03) (end -6.29 16.57) (layer "F.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start 8.95 -14.03) (end 8.95 16.57) (layer "F.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start -8.95 -14.03) (end -6.29 -14.03) (layer "F.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start -8.95 -14.03) (end -8.95 16.57) (layer "F.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start -8.95 16.57) (end -6.29 16.57) (layer "F.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start 6.29 -11.43) (end 8.95 -11.43) (layer "F.SilkS") (stroke (width 0.12) (type solid)))
+            
+    (fp_line (start -6.29 -14.03) (end -8.95 -14.03) (layer "B.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start -6.29 -14.03) (end -6.29 16.57) (layer "B.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start -6.29 16.57) (end -8.95 16.57) (layer "B.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start -8.95 -14.03) (end -8.95 16.57) (layer "B.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start 8.95 -14.03) (end 6.29 -14.03) (layer "B.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start 8.95 -14.03) (end 8.95 16.57) (layer "B.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start 8.95 16.57) (end 6.29 16.57) (layer "B.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start 6.29 -14.03) (end 6.29 16.57) (layer "B.SilkS") (stroke (width 0.12) (type solid)))
+    (fp_line (start -8.95 -11.43) (end -6.29 -11.43) (layer "B.SilkS") (stroke (width 0.12) (type solid)))
+          
+    
+    
+    
+    (fp_text user "R hand back side (M↑)" (at 0 -15.245 0) (layer "F.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)))
+    )
+    (fp_text user "L hand back side (M↑)" (at 0 -15.245 0) (layer "B.SilkS")
+      (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+    )
+    
+    
+  )
+
+  
+  
+  (segment (start 150.82500000000002 79.9595) (end 149.45000000000002 79.9595) (width 0.25) (layer "F.Cu"))
+  (segment (start 141.275 79.9595) (end 142.65 79.9595) (width 0.25) (layer "F.Cu"))
+
+  (segment (start 138.43 79.9595) (end 140.55 79.9595) (width 0.25) (layer "F.Cu"))
+  (segment (start 138.43 79.9595) (end 140.55 79.9595) (width 0.25) (layer "B.Cu"))
+  (segment (start 151.55 79.9595) (end 153.67000000000002 79.9595) (width 0.25) (layer "F.Cu"))
+  (segment (start 153.67000000000002 79.9595) (end 151.55 79.9595) (width 0.25) (layer "B.Cu"))
+
+  (segment (start 143.44530500000002 80.18950000000001) (end 149.22 80.18950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 141.275 79.9595) (end 141.624695 79.9595) (width 0.25) (layer "B.Cu"))
+  (segment (start 142.349695 80.68450000000001) (end 142.95030500000001 80.68450000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 141.624695 79.9595) (end 142.349695 80.68450000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 142.95030500000001 80.68450000000001) (end 143.44530500000002 80.18950000000001) (width 0.25) (layer "B.Cu"))
+
+  (segment (start 150.82500000000002 79.9595) (end 150.47530500000002 79.9595) (width 0.25) (layer "B.Cu"))
+  (segment (start 148.644695 79.7395) (end 142.87 79.7395) (width 0.25) (layer "B.Cu"))
+  (segment (start 150.47530500000002 79.9595) (end 149.75030500000003 79.23450000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 149.75030500000003 79.23450000000001) (end 149.149695 79.23450000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 149.149695 79.23450000000001) (end 148.644695 79.7395) (width 0.25) (layer "B.Cu"))
+        
+  (segment (start 150.82500000000002 82.49950000000001) (end 149.45000000000002 82.49950000000001) (width 0.25) (layer "F.Cu"))
+  (segment (start 141.275 82.49950000000001) (end 142.65 82.49950000000001) (width 0.25) (layer "F.Cu"))
+
+  (segment (start 138.43 82.49950000000001) (end 140.55 82.49950000000001) (width 0.25) (layer "F.Cu"))
+  (segment (start 138.43 82.49950000000001) (end 140.55 82.49950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 151.55 82.49950000000001) (end 153.67000000000002 82.49950000000001) (width 0.25) (layer "F.Cu"))
+  (segment (start 153.67000000000002 82.49950000000001) (end 151.55 82.49950000000001) (width 0.25) (layer "B.Cu"))
+
+  (segment (start 143.44530500000002 82.7295) (end 149.22 82.7295) (width 0.25) (layer "B.Cu"))
+  (segment (start 141.275 82.49950000000001) (end 141.624695 82.49950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 142.349695 83.2245) (end 142.95030500000001 83.2245) (width 0.25) (layer "B.Cu"))
+  (segment (start 141.624695 82.49950000000001) (end 142.349695 83.2245) (width 0.25) (layer "B.Cu"))
+  (segment (start 142.95030500000001 83.2245) (end 143.44530500000002 82.7295) (width 0.25) (layer "B.Cu"))
+
+  (segment (start 150.82500000000002 82.49950000000001) (end 150.47530500000002 82.49950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 148.644695 82.27950000000001) (end 142.87 82.27950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 150.47530500000002 82.49950000000001) (end 149.75030500000003 81.7745) (width 0.25) (layer "B.Cu"))
+  (segment (start 149.75030500000003 81.7745) (end 149.149695 81.7745) (width 0.25) (layer "B.Cu"))
+  (segment (start 149.149695 81.7745) (end 148.644695 82.27950000000001) (width 0.25) (layer "B.Cu"))
+        
+  (segment (start 150.82500000000002 85.0395) (end 149.45000000000002 85.0395) (width 0.25) (layer "F.Cu"))
+  (segment (start 141.275 85.0395) (end 142.65 85.0395) (width 0.25) (layer "F.Cu"))
+
+  (segment (start 138.43 85.0395) (end 140.55 85.0395) (width 0.25) (layer "F.Cu"))
+  (segment (start 138.43 85.0395) (end 140.55 85.0395) (width 0.25) (layer "B.Cu"))
+  (segment (start 151.55 85.0395) (end 153.67000000000002 85.0395) (width 0.25) (layer "F.Cu"))
+  (segment (start 153.67000000000002 85.0395) (end 151.55 85.0395) (width 0.25) (layer "B.Cu"))
+
+  (segment (start 143.44530500000002 85.26950000000001) (end 149.22 85.26950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 141.275 85.0395) (end 141.624695 85.0395) (width 0.25) (layer "B.Cu"))
+  (segment (start 142.349695 85.76450000000001) (end 142.95030500000001 85.76450000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 141.624695 85.0395) (end 142.349695 85.76450000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 142.95030500000001 85.76450000000001) (end 143.44530500000002 85.26950000000001) (width 0.25) (layer "B.Cu"))
+
+  (segment (start 150.82500000000002 85.0395) (end 150.47530500000002 85.0395) (width 0.25) (layer "B.Cu"))
+  (segment (start 148.644695 84.8195) (end 142.87 84.8195) (width 0.25) (layer "B.Cu"))
+  (segment (start 150.47530500000002 85.0395) (end 149.75030500000003 84.31450000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 149.75030500000003 84.31450000000001) (end 149.149695 84.31450000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 149.149695 84.31450000000001) (end 148.644695 84.8195) (width 0.25) (layer "B.Cu"))
+        
+  (segment (start 150.82500000000002 87.57950000000001) (end 149.45000000000002 87.57950000000001) (width 0.25) (layer "F.Cu"))
+  (segment (start 141.275 87.57950000000001) (end 142.65 87.57950000000001) (width 0.25) (layer "F.Cu"))
+
+  (segment (start 138.43 87.57950000000001) (end 140.55 87.57950000000001) (width 0.25) (layer "F.Cu"))
+  (segment (start 138.43 87.57950000000001) (end 140.55 87.57950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 151.55 87.57950000000001) (end 153.67000000000002 87.57950000000001) (width 0.25) (layer "F.Cu"))
+  (segment (start 153.67000000000002 87.57950000000001) (end 151.55 87.57950000000001) (width 0.25) (layer "B.Cu"))
+
+  (segment (start 143.44530500000002 87.80950000000001) (end 149.22 87.80950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 141.275 87.57950000000001) (end 141.624695 87.57950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 142.349695 88.3045) (end 142.95030500000001 88.3045) (width 0.25) (layer "B.Cu"))
+  (segment (start 141.624695 87.57950000000001) (end 142.349695 88.3045) (width 0.25) (layer "B.Cu"))
+  (segment (start 142.95030500000001 88.3045) (end 143.44530500000002 87.80950000000001) (width 0.25) (layer "B.Cu"))
+
+  (segment (start 150.82500000000002 87.57950000000001) (end 150.47530500000002 87.57950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 148.644695 87.35950000000001) (end 142.87 87.35950000000001) (width 0.25) (layer "B.Cu"))
+  (segment (start 150.47530500000002 87.57950000000001) (end 149.75030500000003 86.8545) (width 0.25) (layer "B.Cu"))
+  (segment (start 149.75030500000003 86.8545) (end 149.149695 86.8545) (width 0.25) (layer "B.Cu"))
+  (segment (start 149.149695 86.8545) (end 148.644695 87.35950000000001) (width 0.25) (layer "B.Cu"))
+        
+    
+  
+
+)
+

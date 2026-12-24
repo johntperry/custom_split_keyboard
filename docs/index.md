@@ -4,7 +4,7 @@ This document contains an overview of the plans and goals of the **Custom Split 
 
 ## Introduction
 
-I currently feel like the keyboards I have don't fully meet my needs practically. Key things include:
+I currently feel like the keyboards I have don't fully meet my needs practically, and that this can be solved by designing my own custom keyboard. Some of these key factors include:
 
 - More optimised/better battery life.
 - More portable so it can be taken round different places more easily.
@@ -14,19 +14,18 @@ I currently feel like the keyboards I have don't fully meet my needs practically
 
 The different objectives for the finished keyboard include:
 
-- **Ortholinear**: Partly that I want to try it out, but also it is meant to be very comfy.
-- **Custom layout**: I want to have a comfy layout that is much nicer for coding but also not too dissimilar from QWERTY because I realise that simply fully going away from the norm will be a massive pain to learn again.[^thumb-waste]
-    - Additionally, it would be good to have a *flexible* layout as well. I want to be able to change my opinions on the locations of different keys and experiment.
+- **Ortholinear**: I want to improve my comfort when typing for a long period of time. With AI tools (and hence high typing quanity) becoming commonplace, I want to be free of issues such as RSI.
+- **Custom layout**: I want to use a layout that is nicer for coding but also not too dissimilar from QWERTY.[^thumb-waste]
+    - Additionally, it would be good to have a *flexible* layout as well. I want to be able to change my opinions on the locations of different keys and experiment. (This comes down to firmware)
     - 80%:[^smaller-layers] I want a keyboard that is not too large.
 - **Split layout**: For ergonomics I want to try out a split layout, but I also want to be able to connect the two sides in a robust way to make a single keyboard (that also looks sleek) if wanted.[^pogo-pins]
-- **Low profile**: Currently I don't have any low profile keyboard, and it would be cool to have something that is more portable and practical to use.
-- **Top-of-the-line switches**: I might want to be able to use the keyboard for gaming, so top-tier switches would be preferable.
-- **Compact and portable**: I want to be able to pack and move the keyboard easily, to actually make it feel good to use and that I would want to take it with me.
-- **Good battery**: Since the battery is a point where many keyboards seem to make a compromise and cut corners, I want the battery life to be exceptional even in a small chassis.
+- **Low profile**: For portability - the keyboard shouldn't feel like a chore to take around the place.
+- **Top-of-the-line switches**: The keyboard should be usable for both gaming and productivity, so the switch choices should allow this fact.
+- **Good battery**: If this keyboard will be used all day regularly, the battery should be sufficient to minimise hassle.
 - **Nice feeling materials**: I want the keyboard to *feel* premium. That means ceramic-like keycaps, metal (or high-quality plastic) frame, and nice rubber feet to make it feel sleek and premium.
 - **Good sound/acoustics**: I want it to feel nice to use, so it should have the capability to sound good—using nice materials and including space for sound dampening/adjustment.
-- **Some kind of mouse control**: Like with the Steam Deck trackpads, I want to have some kind of mouse control that I don't have to lift my hands up for. This, I think, will complete a true comfort design for a coding workflow.
-- **Column-staggered**: It's less of a concern than the others, and may be ignored, but it could be a nice thing for ergonomics to have a column-staggered layout which would reduce the amount of travel needed for fingers to get to harder-to-reach letters.
+- **Some kind of mouse control**: Like with the Steam Deck trackpads, I want to have some kind of mouse control that I don't have to lift my hands up for. This should benefit greatly a coding workflow.
+- **Column-staggered**: Further to the comfort of the design, column-staggered design allows for a more comfortable position.
 
 ## Custom Layout
 

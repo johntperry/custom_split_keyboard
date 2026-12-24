@@ -1,0 +1,111 @@
+# Auxiliary keymap & electrical metadata for ECAD/Ergogen/keyboard_layout.yaml
+# Every key ID matches an exact Ergogen point name in left_keyboard.kicad_pcb.
+# Right-half keys reuse the same Ergogen point IDs mirrored horizontally.
+
+meta:
+  geometry_source: keyboard_layout.yaml
+  dxf_source: left_keyboard.dxf
+  pcb_source: left_keyboard.kicad_pcb
+  keycap_size_mm: 18.0
+  mirror_gap_mm: 35.0
+  legend_positions:
+    base: bottom_left
+    shift: top_left
+    fn: top_right
+
+power_zones:
+  priority:
+    label: "Priority (Always-On, 1000 Hz)"
+    color: "#E05A47"
+  bank_1:
+    label: "Strobed Bank 1 (Primary Typing)"
+    color: "#4C8CBF"
+  bank_2:
+    label: "Strobed Bank 2 (Numbers / Peripheral)"
+    color: "#52A87A"
+
+left:
+  # --- Pinky zone (2 columns x 4 rows) ---
+  pinky_left_pinky_pinky_very_top: { base: "Esc",   zone: bank_2 }
+  pinky_left_pinky_pinky_top:      { base: "Tab",   zone: bank_2 }
+  pinky_left_pinky_pinky_home_row: { base: "Caps",  zone: bank_2 }
+  pinky_left_pinky_pinky_bottom:   { base: "Shift", zone: priority }
+
+  pinky_pinky_pinky_very_top:      { base: "1", fn: "F1", zone: bank_2 }
+  pinky_pinky_pinky_top:           { base: "Q",           zone: bank_1 }
+  pinky_pinky_pinky_home_row:      { base: "A",           zone: priority }
+  pinky_pinky_pinky_bottom:        { base: "Z",           zone: bank_1 }
+
+  # --- Matrix zone (4 columns x 5 rows) ---
+  matrix_ring_very_top:            { base: "2", fn: "F2", zone: bank_2 }
+  matrix_ring_top:                 { base: "W",           zone: priority }
+  matrix_ring_home:                { base: "S",           zone: priority }
+  matrix_ring_bottom:              { base: "X",           zone: bank_1 }
+  matrix_ring_very_bottom:         { base: "Ctrl",        zone: priority }
+
+  matrix_middle_very_top:          { base: "3", fn: "F3", zone: bank_2 }
+  matrix_middle_top:               { base: "E",           zone: bank_1 }
+  matrix_middle_home:              { base: "D",           zone: priority }
+  matrix_middle_bottom:            { base: "C",           zone: bank_1 }
+  matrix_middle_very_bottom:       { base: "Meta",        zone: bank_2 }
+
+  matrix_index_very_top:           { base: "4", fn: "F4",   zone: bank_2 }
+  matrix_index_top:                { base: "R",             zone: bank_1 }
+  matrix_index_home:               { base: "F", homing: true, zone: bank_1 }
+  matrix_index_bottom:             { base: "V", fn: "Home", zone: bank_1 }
+  matrix_index_very_bottom:        { base: "Alt",           zone: bank_2 }
+
+  matrix_inner_very_top:           { base: "5", fn: "F5",   zone: bank_2 }
+  matrix_inner_top:                { base: "T",             zone: bank_1 }
+  matrix_inner_home:               { base: "G",             zone: bank_1 }
+  matrix_inner_bottom:             { base: "B", fn: "PgUp", zone: bank_1 }
+  matrix_inner_very_bottom:        { base: "(", shift: "[", fn: "{", zone: bank_1 }
+
+  # --- Thumb cluster (2 keys) ---
+  thumb_tucky:                     { base: "Fn",                       zone: bank_1 }
+  thumb_reachy:                    { base: "Enter", shift: "Space",    zone: priority }
+
+right:
+  # Symmetrically mirrored right-hand layout (same Ergogen point IDs).
+  # Columns from inner -> outer: matrix_inner, matrix_index, matrix_middle,
+  # matrix_ring, pinky_pinky, pinky_left_pinky.
+
+  # --- Matrix zone (inner -> ring, 4 columns x 5 rows) ---
+  matrix_inner_very_top:           { base: "6", fn: "F6",   zone: bank_2 }
+  matrix_inner_top:                { base: "Y",             zone: bank_1 }
+  matrix_inner_home:               { base: "H",             zone: bank_1 }
+  matrix_inner_bottom:             { base: "N", fn: "PgDn", zone: bank_1 }
+  matrix_inner_very_bottom:        { base: ")", shift: "]", fn: "}", zone: bank_1 }
+
+  matrix_index_very_top:           { base: "7", fn: "F7",   zone: bank_2 }
+  matrix_index_top:                { base: "U",             zone: bank_1 }
+  matrix_index_home:               { base: "J", fn: "←", homing: true, zone: bank_1 }
+  matrix_index_bottom:             { base: "M", fn: "End",  zone: bank_1 }
+  matrix_index_very_bottom:        { base: "Alt",           zone: bank_2 }
+
+  matrix_middle_very_top:          { base: "8", fn: "F8",   zone: bank_2 }
+  matrix_middle_top:               { base: "I", fn: "↑",    zone: bank_1 }
+  matrix_middle_home:              { base: "K", fn: "↓",    zone: bank_1 }
+  matrix_middle_bottom:            { base: ",", shift: "<", zone: bank_1 }
+  matrix_middle_very_bottom:       { base: "\\", shift: "|", fn: "F12", zone: bank_2 }
+
+  matrix_ring_very_top:            { base: "9", fn: "F9",   zone: bank_2 }
+  matrix_ring_top:                 { base: "O",             zone: bank_1 }
+  matrix_ring_home:                { base: "L", fn: "→",    zone: bank_1 }
+  matrix_ring_bottom:              { base: ".", shift: ">", zone: bank_1 }
+  matrix_ring_very_bottom:         { base: "Ctrl",          zone: bank_2 }
+
+  # --- Pinky zone (inner -> outer, 2 columns x 4 rows) ---
+  pinky_pinky_pinky_very_top:      { base: "0", fn: "F10",  zone: bank_2 }
+  pinky_pinky_pinky_top:           { base: "P",             zone: bank_1 }
+  pinky_pinky_pinky_home_row:      { base: ";", shift: ":", zone: bank_1 }
+  pinky_pinky_pinky_bottom:        { base: "/", shift: "?", zone: bank_1 }
+
+  pinky_left_pinky_pinky_very_top: { base: "=", shift: "+", fn: "F11", zone: bank_2 }
+  pinky_left_pinky_pinky_top:      { base: "Bksp", fn: "Del",          zone: bank_1 }
+  pinky_left_pinky_pinky_home_row: { base: "'", shift: "\"", fn: "`",  zone: bank_1 }
+  pinky_left_pinky_pinky_bottom:   { base: "Shift",                    zone: bank_1 }
+
+  # --- Thumb cluster (2 keys, mirrored) ---
+  thumb_tucky:                     { base: "Fn",                       zone: bank_1 }
+  thumb_reachy:                    { base: "Space", shift: "-", fn: "_", zone: priority }
